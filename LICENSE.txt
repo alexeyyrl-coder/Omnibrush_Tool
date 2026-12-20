@@ -1,0 +1,47 @@
+# Omnibrush Tool — Source Available License v1.0
+
+Copyright © 2026 Leonid Kuryshev — Coeureal.
+All rights reserved.
+
+## 1. Permissions
+
+Permission is granted, free of charge, to any person obtaining a copy of Omnibrush Tool and its source code to:
+
+- Use the software for personal, educational, professional and commercial production purposes.
+- Study and modify the source code.
+- Add features, fix bugs and improve the software.
+- Create forks and distribute original or modified versions free of charge.
+
+## 2. Restrictions
+
+Without prior written permission from the copyright holder, users may not:
+
+- Sell, rent or commercially license the software or any derivative version.
+- Distribute the software or its derivatives as part of a paid software package.
+- Incorporate proprietary portions of the source code into commercially distributed software.
+- Remove or alter the original copyright and license notices.
+- Claim authorship of the original software.
+
+All redistributed versions must include this license, retain the original copyright notices and clearly identify any modifications.
+
+## 3. User-generated content
+
+Brushes, alphas, textures, masks and other assets created using Omnibrush Tool are not subject to the software distribution restrictions of this license.
+
+Users may freely use, modify, distribute, license and sell their creations without royalties or mandatory attribution to Omnibrush Tool, subject to applicable third-party rights.
+
+## 4. Ownership
+
+The original software remains the intellectual property of its respective rights holders. Contributors retain any rights they hold in their original contributions.
+
+## 5. Third-party components
+
+Third-party components remain subject to their respective licenses.
+
+## 6. Disclaimer
+
+The software is provided as is, without warranties, to the extent permitted by applicable law.
+
+## 7. Reserved rights
+
+All rights not expressly granted by this license are reserved, subject to applicable law.
