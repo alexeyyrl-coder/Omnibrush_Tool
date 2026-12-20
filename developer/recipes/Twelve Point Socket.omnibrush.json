@@ -1,0 +1,124 @@
+{
+  "name": "Twelve Point Socket",
+  "layers": [
+    {
+      "id": "l211",
+      "source": {
+        "type": "ring",
+        "params": {
+          "radius": 0.66,
+          "width": 0.16
+        },
+        "enabled": true,
+        "id": "m209"
+      },
+      "modifiers": [
+        {
+          "type": "bevel",
+          "params": {
+            "width": 0.06,
+            "curve": "smooth",
+            "threshold": 0.5,
+            "top": 1
+          },
+          "enabled": true,
+          "id": "m210"
+        }
+      ],
+      "name": "Anneau",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l214",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.56
+        },
+        "enabled": true,
+        "id": "m212"
+      },
+      "modifiers": [
+        {
+          "type": "dome",
+          "params": {
+            "width": 0.42,
+            "exponent": 0.5,
+            "threshold": 0.5
+          },
+          "enabled": true,
+          "id": "m213"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l217",
+      "source": {
+        "type": "star",
+        "params": {
+          "tips": 12,
+          "radius": 0.42,
+          "innerRatio": 0.76,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m215"
+      },
+      "modifiers": [
+        {
+          "type": "bevel",
+          "params": {
+            "width": 0.04,
+            "curve": "smooth",
+            "threshold": 0.5,
+            "top": 1
+          },
+          "enabled": true,
+          "id": "m216"
+        }
+      ],
+      "name": "Étoile",
+      "visible": true,
+      "opacity": 1,
+      "blend": "subtract"
+    },
+    {
+      "id": "l219",
+      "source": {
+        "type": "ring",
+        "params": {
+          "radius": 0.51,
+          "width": 0.018
+        },
+        "enabled": true,
+        "id": "m218"
+      },
+      "modifiers": [],
+      "name": "Anneau",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Mécanique"
+}

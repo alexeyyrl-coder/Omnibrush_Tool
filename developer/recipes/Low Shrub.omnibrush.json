@@ -1,0 +1,93 @@
+{
+  "name": "Low Shrub",
+  "layers": [
+    {
+      "id": "l183",
+      "source": {
+        "type": "spline",
+        "params": {
+          "thickness": 0.026,
+          "taper": 0.96,
+          "x0": 0,
+          "y0": -0.47,
+          "x1": 0.08,
+          "y1": -0.26,
+          "x2": -0.05,
+          "y2": 0.18,
+          "x3": 0,
+          "y3": 0.43
+        },
+        "enabled": true,
+        "id": "m179"
+      },
+      "modifiers": [
+        {
+          "type": "clump",
+          "params": {
+            "shoots": 11,
+            "spread": 63,
+            "base": 0.28,
+            "variation": 0.39,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m180"
+        },
+        {
+          "type": "branch",
+          "params": {
+            "branches": 10,
+            "start": 0.28,
+            "end": 0.94,
+            "reach": 0.46,
+            "angle": 60,
+            "bend": 0.28,
+            "variation": 0.32,
+            "shrink": 0.61,
+            "paired": false,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m181"
+        },
+        {
+          "type": "foliage",
+          "params": {
+            "density": 23,
+            "start": 0.18,
+            "end": 0.98,
+            "leafSize": 0.124,
+            "breadth": 0.61,
+            "angle": 48,
+            "profile": "oval",
+            "variation": 0.58,
+            "shade": 0.63,
+            "paired": false,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m182"
+        }
+      ],
+      "name": "Tige Bézier",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Splines"
+}

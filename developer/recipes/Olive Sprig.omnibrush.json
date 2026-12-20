@@ -1,0 +1,64 @@
+{
+  "name": "Olive Sprig",
+  "layers": [
+    {
+      "id": "l191",
+      "source": {
+        "type": "spline",
+        "params": {
+          "thickness": 0.023,
+          "taper": 0.96,
+          "x0": -0.53,
+          "y0": -0.8,
+          "x1": 0.12,
+          "y1": -0.2,
+          "x2": -0.14,
+          "y2": 0.16,
+          "x3": 0.42,
+          "y3": 0.69
+        },
+        "enabled": true,
+        "id": "m189"
+      },
+      "modifiers": [
+        {
+          "type": "foliage",
+          "params": {
+            "density": 17,
+            "start": 0.18,
+            "end": 0.98,
+            "leafSize": 0.46,
+            "breadth": 0.32,
+            "angle": 54,
+            "profile": "lance",
+            "variation": 0.33,
+            "shade": 0.38,
+            "paired": false,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m190"
+        }
+      ],
+      "name": "Tige Bézier",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Splines"
+}

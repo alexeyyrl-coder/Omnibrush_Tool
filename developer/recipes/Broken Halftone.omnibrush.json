@@ -1,0 +1,82 @@
+{
+  "name": "Broken Halftone",
+  "layers": [
+    {
+      "id": "l141",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.045
+        },
+        "enabled": true,
+        "id": "m136"
+      },
+      "modifiers": [
+        {
+          "type": "gridArray",
+          "params": {
+            "cols": 15,
+            "rows": 15,
+            "spacingX": 0.1,
+            "spacingY": 0.1,
+            "stagger": 0
+          },
+          "enabled": true,
+          "id": "m137"
+        },
+        {
+          "type": "falloff",
+          "params": {
+            "shape": "circle",
+            "inner": 0.5,
+            "outer": 0.85,
+            "x": 0,
+            "y": 0,
+            "aspect": 1
+          },
+          "enabled": true,
+          "id": "m138"
+        },
+        {
+          "type": "noiseMultiply",
+          "params": {
+            "amount": 0.8,
+            "frequency": 48,
+            "octaves": 2,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m139"
+        },
+        {
+          "type": "threshold",
+          "params": {
+            "cutoff": 0.35,
+            "softness": 0.04
+          },
+          "enabled": true,
+          "id": "m140"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Motifs"
+}

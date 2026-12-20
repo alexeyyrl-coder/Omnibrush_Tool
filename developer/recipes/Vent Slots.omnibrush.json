@@ -1,0 +1,80 @@
+{
+  "name": "Vent Slots",
+  "layers": [
+    {
+      "id": "l51",
+      "source": {
+        "type": "roundedRect",
+        "params": {
+          "width": 1.5,
+          "height": 0.95,
+          "round": 0.12
+        },
+        "enabled": true,
+        "id": "m49"
+      },
+      "modifiers": [
+        {
+          "type": "bevel",
+          "params": {
+            "width": 0.08,
+            "curve": "smooth",
+            "threshold": 0.5,
+            "top": 1
+          },
+          "enabled": true,
+          "id": "m50"
+        }
+      ],
+      "name": "Rectangle",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l54",
+      "source": {
+        "type": "capsule",
+        "params": {
+          "length": 0.62,
+          "radius": 0.055,
+          "angle": 90
+        },
+        "enabled": true,
+        "id": "m52"
+      },
+      "modifiers": [
+        {
+          "type": "linearArray",
+          "params": {
+            "count": 6,
+            "dx": 0.2,
+            "dy": 0,
+            "centred": true
+          },
+          "enabled": true,
+          "id": "m53"
+        }
+      ],
+      "name": "Capsule",
+      "visible": true,
+      "opacity": 0.8,
+      "blend": "subtract"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Mécanique"
+}

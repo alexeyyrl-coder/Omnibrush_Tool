@@ -1,0 +1,80 @@
+{
+  "name": "Industrial Trim",
+  "layers": [
+    {
+      "id": "l117",
+      "source": {
+        "type": "roundedRect",
+        "params": {
+          "width": 1.5,
+          "height": 0.35,
+          "round": 0.08
+        },
+        "enabled": true,
+        "id": "m115"
+      },
+      "modifiers": [
+        {
+          "type": "bevel",
+          "params": {
+            "width": 0.06,
+            "curve": "smooth",
+            "threshold": 0.5,
+            "top": 1
+          },
+          "enabled": true,
+          "id": "m116"
+        }
+      ],
+      "name": "Rectangle",
+      "visible": true,
+      "opacity": 0.5,
+      "blend": "max"
+    },
+    {
+      "id": "l120",
+      "source": {
+        "type": "capsule",
+        "params": {
+          "length": 0.14,
+          "radius": 0.035,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m118"
+      },
+      "modifiers": [
+        {
+          "type": "linearArray",
+          "params": {
+            "count": 7,
+            "dx": 0.2,
+            "dy": 0,
+            "centred": true
+          },
+          "enabled": true,
+          "id": "m119"
+        }
+      ],
+      "name": "Capsule",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Mécanique"
+}

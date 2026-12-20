@@ -1,0 +1,86 @@
+{
+  "name": "Solar Flare",
+  "layers": [
+    {
+      "id": "l232",
+      "source": {
+        "type": "star",
+        "params": {
+          "tips": 36,
+          "radius": 0.88,
+          "innerRatio": 0.36,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m230"
+      },
+      "modifiers": [
+        {
+          "type": "falloff",
+          "params": {
+            "shape": "circle",
+            "inner": 0.47,
+            "outer": 0.91,
+            "x": 0,
+            "y": 0,
+            "aspect": 1
+          },
+          "enabled": true,
+          "id": "m231"
+        }
+      ],
+      "name": "Étoile",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l234",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.35
+        },
+        "enabled": true,
+        "id": "m233"
+      },
+      "modifiers": [],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "subtract"
+    },
+    {
+      "id": "l236",
+      "source": {
+        "type": "ring",
+        "params": {
+          "radius": 0.28,
+          "width": 0.04
+        },
+        "enabled": true,
+        "id": "m235"
+      },
+      "modifiers": [],
+      "name": "Anneau",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Motifs"
+}

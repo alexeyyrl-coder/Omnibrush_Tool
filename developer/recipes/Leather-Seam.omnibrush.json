@@ -1,0 +1,125 @@
+{
+  "name": "Leather · Seam",
+  "layers": [
+    {
+      "id": "l420",
+      "source": {
+        "type": "capsule",
+        "params": {
+          "length": 0.104,
+          "radius": 0.025,
+          "angle": 67
+        },
+        "enabled": true,
+        "id": "m416"
+      },
+      "modifiers": [
+        {
+          "type": "linearArray",
+          "params": {
+            "count": 9,
+            "dx": 0.165,
+            "dy": 0,
+            "centred": true
+          },
+          "enabled": true,
+          "id": "m417"
+        },
+        {
+          "type": "dome",
+          "params": {
+            "width": 0.025,
+            "exponent": 0.5,
+            "threshold": 0.5
+          },
+          "enabled": true,
+          "id": "m418"
+        },
+        {
+          "type": "noiseMultiply",
+          "params": {
+            "amount": 0.33,
+            "frequency": 61,
+            "octaves": 2,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m419"
+        }
+      ],
+      "name": "Capsule",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l425",
+      "source": {
+        "type": "capsule",
+        "params": {
+          "length": 0.104,
+          "radius": 0.025,
+          "angle": -67
+        },
+        "enabled": true,
+        "id": "m421"
+      },
+      "modifiers": [
+        {
+          "type": "linearArray",
+          "params": {
+            "count": 9,
+            "dx": 0.165,
+            "dy": 0,
+            "centred": true
+          },
+          "enabled": true,
+          "id": "m422"
+        },
+        {
+          "type": "transform",
+          "params": {
+            "x": 0,
+            "y": 0.14,
+            "angle": 0,
+            "sx": 1,
+            "sy": 1,
+            "px": 0,
+            "py": 0
+          },
+          "enabled": true,
+          "id": "m423"
+        },
+        {
+          "type": "dome",
+          "params": {
+            "width": 0.025,
+            "exponent": 0.5,
+            "threshold": 0.5
+          },
+          "enabled": true,
+          "id": "m424"
+        }
+      ],
+      "name": "Capsule",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Studio"
+}

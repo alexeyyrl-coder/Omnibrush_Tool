@@ -1,0 +1,82 @@
+{
+  "name": "Wrinkles · Fold",
+  "layers": [
+    {
+      "id": "l437",
+      "source": {
+        "type": "capsule",
+        "params": {
+          "length": 1.31,
+          "radius": 0.026,
+          "angle": 12
+        },
+        "enabled": true,
+        "id": "m432"
+      },
+      "modifiers": [
+        {
+          "type": "linearArray",
+          "params": {
+            "count": 4,
+            "dx": 0,
+            "dy": 0.11,
+            "centred": true
+          },
+          "enabled": true,
+          "id": "m433"
+        },
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.046,
+            "freq": 5,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m434"
+        },
+        {
+          "type": "blur",
+          "params": {
+            "sigma": 0.009
+          },
+          "enabled": true,
+          "id": "m435"
+        },
+        {
+          "type": "falloff",
+          "params": {
+            "shape": "circle",
+            "inner": 0.25,
+            "outer": 0.78,
+            "x": 0,
+            "y": 0,
+            "aspect": 1
+          },
+          "enabled": true,
+          "id": "m436"
+        }
+      ],
+      "name": "Capsule",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Studio"
+}

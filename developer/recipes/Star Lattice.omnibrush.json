@@ -1,0 +1,83 @@
+{
+  "name": "Star Lattice",
+  "layers": [
+    {
+      "id": "l255",
+      "source": {
+        "type": "star",
+        "params": {
+          "tips": 6,
+          "radius": 0.147,
+          "innerRatio": 0.56,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m253"
+      },
+      "modifiers": [
+        {
+          "type": "gridArray",
+          "params": {
+            "cols": 5,
+            "rows": 5,
+            "spacingX": 0.32,
+            "spacingY": 0.32,
+            "stagger": 0
+          },
+          "enabled": true,
+          "id": "m254"
+        }
+      ],
+      "name": "Étoile",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l258",
+      "source": {
+        "type": "polygon",
+        "params": {
+          "sides": 6,
+          "radius": 0.05,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m256"
+      },
+      "modifiers": [
+        {
+          "type": "gridArray",
+          "params": {
+            "cols": 5,
+            "rows": 5,
+            "spacingX": 0.32,
+            "spacingY": 0.32,
+            "stagger": 0
+          },
+          "enabled": true,
+          "id": "m257"
+        }
+      ],
+      "name": "Polygone",
+      "visible": true,
+      "opacity": 1,
+      "blend": "subtract"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Motifs"
+}

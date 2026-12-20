@@ -1,0 +1,95 @@
+{
+  "name": "Diamond Tiles",
+  "layers": [
+    {
+      "id": "l249",
+      "source": {
+        "type": "polygon",
+        "params": {
+          "sides": 4,
+          "radius": 0.135,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m246"
+      },
+      "modifiers": [
+        {
+          "type": "gridArray",
+          "params": {
+            "cols": 7,
+            "rows": 7,
+            "spacingX": 0.27,
+            "spacingY": 0.27,
+            "stagger": 0
+          },
+          "enabled": true,
+          "id": "m247"
+        },
+        {
+          "type": "falloff",
+          "params": {
+            "shape": "circle",
+            "inner": 0.7,
+            "outer": 0.97,
+            "x": 0,
+            "y": 0,
+            "aspect": 1
+          },
+          "enabled": true,
+          "id": "m248"
+        }
+      ],
+      "name": "Polygone",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l252",
+      "source": {
+        "type": "polygon",
+        "params": {
+          "sides": 4,
+          "radius": 0.076,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m250"
+      },
+      "modifiers": [
+        {
+          "type": "gridArray",
+          "params": {
+            "cols": 7,
+            "rows": 7,
+            "spacingX": 0.27,
+            "spacingY": 0.27,
+            "stagger": 0
+          },
+          "enabled": true,
+          "id": "m251"
+        }
+      ],
+      "name": "Polygone",
+      "visible": true,
+      "opacity": 1,
+      "blend": "subtract"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Motifs"
+}

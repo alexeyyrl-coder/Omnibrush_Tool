@@ -1,0 +1,4 @@
+{"i":6,"name":"Vent Slots","group":"Mécanique","n":4096,"ms":2139,"min":0,"max":1,"coverage":0.34979820251464844,"edge":0,"invalid":0,"mean":0.21461392584050892}
+{"i":32,"name":"Winter Tree","group":"Splines","n":4096,"ms":366,"min":0,"max":1,"coverage":0.05883556604385376,"edge":0,"invalid":0,"mean":0.05177435178097461}
+{"i":36,"name":"Oak Leaf","group":"Splines","n":4096,"ms":437,"min":0,"max":0.9999999403953552,"coverage":0.15488404035568237,"edge":0,"invalid":0,"mean":0.11274500729905057}
+{"i":48,"name":"Earth Fissures","group":"Texture","n":4096,"ms":8015,"min":0,"max":0.9710254669189453,"coverage":0.14049959182739258,"edge":0,"invalid":0,"mean":0.06367685847641931}

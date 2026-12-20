@@ -1,0 +1,98 @@
+{
+  "name": "Pine",
+  "layers": [
+    {
+      "id": "l196",
+      "source": {
+        "type": "spline",
+        "params": {
+          "thickness": 0.033,
+          "taper": 0.96,
+          "x0": -0.04,
+          "y0": -0.85,
+          "x1": 0,
+          "y1": -0.19,
+          "x2": 0,
+          "y2": 0.1,
+          "x3": 0,
+          "y3": 0.69
+        },
+        "enabled": true,
+        "id": "m192"
+      },
+      "modifiers": [
+        {
+          "type": "branch",
+          "params": {
+            "branches": 22,
+            "start": 0.17,
+            "end": 0.94,
+            "reach": 0.44,
+            "angle": 105,
+            "bend": 0.16,
+            "variation": 0.38,
+            "shrink": 0.61,
+            "paired": true,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m193"
+        },
+        {
+          "type": "branch",
+          "params": {
+            "branches": 13,
+            "start": 0.28,
+            "end": 0.94,
+            "reach": 0.4,
+            "angle": 45,
+            "bend": 0.3,
+            "variation": 0.32,
+            "shrink": 0.61,
+            "paired": false,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m194"
+        },
+        {
+          "type": "foliage",
+          "params": {
+            "density": 16,
+            "start": 0.18,
+            "end": 0.98,
+            "leafSize": 0.092,
+            "breadth": 0.36,
+            "angle": 53,
+            "profile": "needle",
+            "variation": 0.55,
+            "shade": 0.38,
+            "paired": false,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m195"
+        }
+      ],
+      "name": "Tige Bézier",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Splines"
+}

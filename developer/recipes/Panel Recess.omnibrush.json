@@ -1,0 +1,80 @@
+{
+  "name": "Panel Recess",
+  "layers": [
+    {
+      "id": "l123",
+      "source": {
+        "type": "roundedRect",
+        "params": {
+          "width": 1.4,
+          "height": 0.95,
+          "round": 0.12
+        },
+        "enabled": true,
+        "id": "m121"
+      },
+      "modifiers": [
+        {
+          "type": "bevel",
+          "params": {
+            "width": 0.06,
+            "curve": "smooth",
+            "threshold": 0.5,
+            "top": 1
+          },
+          "enabled": true,
+          "id": "m122"
+        }
+      ],
+      "name": "Rectangle",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l126",
+      "source": {
+        "type": "roundedRect",
+        "params": {
+          "width": 1.15,
+          "height": 0.7,
+          "round": 0.08
+        },
+        "enabled": true,
+        "id": "m124"
+      },
+      "modifiers": [
+        {
+          "type": "bevel",
+          "params": {
+            "width": 0.06,
+            "curve": "smooth",
+            "threshold": 0.5,
+            "top": 1
+          },
+          "enabled": true,
+          "id": "m125"
+        }
+      ],
+      "name": "Rectangle",
+      "visible": true,
+      "opacity": 0.7,
+      "blend": "subtract"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Mécanique"
+}

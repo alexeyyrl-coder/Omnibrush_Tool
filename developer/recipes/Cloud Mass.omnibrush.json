@@ -1,0 +1,75 @@
+{
+  "name": "Cloud Mass",
+  "layers": [
+    {
+      "id": "l59",
+      "source": {
+        "type": "noise",
+        "params": {
+          "mode": "fBm",
+          "frequency": 5,
+          "octaves": 5,
+          "gain": 0.5,
+          "lacunarity": 2,
+          "seed": 0
+        },
+        "enabled": true,
+        "id": "m55"
+      },
+      "modifiers": [
+        {
+          "type": "levels",
+          "params": {
+            "inBlack": 0.2,
+            "inWhite": 0.84,
+            "gamma": 1,
+            "outBlack": 0,
+            "outWhite": 1
+          },
+          "enabled": true,
+          "id": "m56"
+        },
+        {
+          "type": "blur",
+          "params": {
+            "sigma": 0.015
+          },
+          "enabled": true,
+          "id": "m57"
+        },
+        {
+          "type": "falloff",
+          "params": {
+            "shape": "circle",
+            "inner": 0.3,
+            "outer": 0.9,
+            "x": 0,
+            "y": 0,
+            "aspect": 1
+          },
+          "enabled": true,
+          "id": "m58"
+        }
+      ],
+      "name": "Bruit",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Peinture"
+}

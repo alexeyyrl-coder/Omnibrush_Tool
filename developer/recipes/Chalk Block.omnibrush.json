@@ -1,0 +1,87 @@
+{
+  "name": "Chalk Block",
+  "layers": [
+    {
+      "id": "l345",
+      "source": {
+        "type": "roundedRect",
+        "params": {
+          "width": 1.18,
+          "height": 0.56,
+          "round": 0.04
+        },
+        "enabled": true,
+        "id": "m340"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.062,
+            "freq": 25,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m341"
+        },
+        {
+          "type": "noiseMultiply",
+          "params": {
+            "amount": 0.99,
+            "frequency": 123,
+            "octaves": 2,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m342"
+        },
+        {
+          "type": "levels",
+          "params": {
+            "inBlack": 0.29,
+            "inWhite": 0.83,
+            "gamma": 1,
+            "outBlack": 0,
+            "outWhite": 1
+          },
+          "enabled": true,
+          "id": "m343"
+        },
+        {
+          "type": "transform",
+          "params": {
+            "x": 0,
+            "y": 0,
+            "angle": 24,
+            "sx": 1,
+            "sy": 1,
+            "px": 0,
+            "py": 0
+          },
+          "enabled": true,
+          "id": "m344"
+        }
+      ],
+      "name": "Rectangle",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Peinture"
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Spray Mist",
+  "layers": [
+    {
+      "id": "l131",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.1
+        },
+        "enabled": true,
+        "id": "m127"
+      },
+      "modifiers": [
+        {
+          "type": "dome",
+          "params": {
+            "width": 0.09,
+            "exponent": 0.5,
+            "threshold": 0.5
+          },
+          "enabled": true,
+          "id": "m128"
+        },
+        {
+          "type": "scatter",
+          "params": {
+            "count": 240,
+            "zone": "disk",
+            "radius": 0.8,
+            "sizeMin": 0.08,
+            "sizeMax": 0.65,
+            "angleMin": -180,
+            "angleMax": 180,
+            "intensityMin": 0.2,
+            "intensityMax": 0.9,
+            "mode": "uniform",
+            "localSeed": 0
+          },
+          "enabled": true,
+          "id": "m129"
+        },
+        {
+          "type": "falloff",
+          "params": {
+            "shape": "circle",
+            "inner": 0.25,
+            "outer": 0.9,
+            "x": 0,
+            "y": 0,
+            "aspect": 1
+          },
+          "enabled": true,
+          "id": "m130"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Peinture"
+}

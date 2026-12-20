@@ -1,0 +1,3564 @@
+{
+  "out": [
+    {
+      "name": "Réversibilité translation hors cadre",
+      "pass": false,
+      "ok": false,
+      "originalMax": 1,
+      "afterMax": 0,
+      "mae": 0.23765021353392513
+    },
+    {
+      "name": "Polygon angle zéro : rayon maximal sur le cadran",
+      "pass": false,
+      "ok": false,
+      "axial": 0,
+      "diagonal": 1,
+      "note": "radius convention to clarify; polygon normals currently rotated relative to star"
+    },
+    {
+      "name": "Directional blur infinitésimal neutre (diagonale)",
+      "pass": true,
+      "ok": true,
+      "mae": 7.27874958681862e-17,
+      "maxDiff": 1.6057103631211996e-14
+    },
+    {
+      "name": "Directional blur symétrie 180°",
+      "pass": true,
+      "ok": true,
+      "mae": 0
+    },
+    {
+      "name": "Voronoi seed fixe, déterminisme",
+      "pass": true,
+      "ok": true
+    },
+    {
+      "name": "Global seed noiseMultiply",
+      "pass": true,
+      "ok": true
+    },
+    {
+      "name": "Global localSeed scatter",
+      "pass": true,
+      "ok": true
+    },
+    {
+      "name": "Validation ID source absent",
+      "pass": true,
+      "ok": true
+    },
+    {
+      "name": "Validation ID source en collision",
+      "pass": true,
+      "ok": true
+    },
+    {
+      "name": "Validation profil inventé",
+      "pass": true,
+      "ok": true
+    },
+    {
+      "name": "Validation primitive params null",
+      "pass": true,
+      "ok": true,
+      "error": "Projet incompatible ou incomplet"
+    },
+    {
+      "name": "Validation clé aléatoire invalide",
+      "pass": true,
+      "ok": true
+    },
+    {
+      "name": "Bevel propagation sur bord gauche",
+      "pass": true,
+      "ok": true,
+      "left": 0.001999184023588896,
+      "next": 0.01735687255859375,
+      "note": "see side propagation and border policy"
+    },
+    {
+      "name": "Premier calque Multiply",
+      "pass": false,
+      "ok": false,
+      "note": "mathematical zero-on-black, UX warning needed"
+    },
+    {
+      "name": "Arc 0 et count>1",
+      "pass": true,
+      "ok": true,
+      "unique": 1
+    },
+    {
+      "name": "Star innerRatio=1, radius: filled center",
+      "pass": true,
+      "ok": true
+    },
+    {
+      "name": "Range input constraints finite defaults",
+      "pass": true,
+      "ok": true,
+      "count": 172
+    },
+    {
+      "name": "Leaf teeth oval",
+      "pass": true,
+      "ok": true,
+      "mae": 0.034497033346269745,
+      "conditional": false
+    },
+    {
+      "name": "Leaf teeth lance",
+      "pass": true,
+      "ok": true,
+      "mae": 0.02727579639395117,
+      "conditional": true
+    },
+    {
+      "name": "Leaf teeth lobed",
+      "pass": true,
+      "ok": true,
+      "mae": 0.026768190702568972,
+      "conditional": true
+    },
+    {
+      "name": "Leaf teeth needle",
+      "pass": true,
+      "ok": true,
+      "mae": 0.015384123664262006,
+      "conditional": true
+    },
+    {
+      "name": "Leaf Clump variations (spread=0/base=0)",
+      "pass": true,
+      "ok": true,
+      "mae": 0.014702040862175636
+    }
+  ],
+  "sweep": [
+    {
+      "type": "bitmap",
+      "param": "x",
+      "default": 0,
+      "results": [
+        {
+          "value": -2,
+          "finite": true,
+          "min": 0,
+          "max": 0.4922146201133728,
+          "mae": 0.46874999998883343
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 0.4922146201133728,
+          "mae": 0.46874999998883343
+        }
+      ]
+    },
+    {
+      "type": "bitmap",
+      "param": "y",
+      "default": 0,
+      "results": [
+        {
+          "value": -2,
+          "finite": true,
+          "min": 0,
+          "max": 0.4922146201133728,
+          "mae": 0.46874999998883343
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 0.4922146201133728,
+          "mae": 0.46874999998883343
+        }
+      ]
+    },
+    {
+      "type": "bitmap",
+      "param": "sx",
+      "default": 1,
+      "results": [
+        {
+          "value": 0.05,
+          "finite": true,
+          "min": 0,
+          "max": 0.8911675214767456,
+          "mae": 0.5250651041601991
+        },
+        {
+          "value": 5,
+          "finite": true,
+          "min": 0.4552137553691864,
+          "max": 0.9937554001808167,
+          "mae": 0.1500000001008933
+        }
+      ]
+    },
+    {
+      "type": "bitmap",
+      "param": "sy",
+      "default": 1,
+      "results": [
+        {
+          "value": 0.05,
+          "finite": true,
+          "min": 0,
+          "max": 0.8911675214767456,
+          "mae": 0.5250651041601991
+        },
+        {
+          "value": 5,
+          "finite": true,
+          "min": 0.4552137553691864,
+          "max": 0.9937554001808167,
+          "mae": 0.1500000001008933
+        }
+      ]
+    },
+    {
+      "type": "star",
+      "param": "tips",
+      "default": 5,
+      "results": [
+        {
+          "value": 3,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.06291749969689893
+        },
+        {
+          "value": 48,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0725661551973139
+        }
+      ]
+    },
+    {
+      "type": "star",
+      "param": "radius",
+      "default": 0.62,
+      "results": [
+        {
+          "value": 0.01,
+          "finite": true,
+          "min": 0,
+          "max": 0.2551839053630829,
+          "mae": 0.12422586237173366
+        },
+        {
+          "value": 0.95,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.16751470307816715
+        }
+      ]
+    },
+    {
+      "type": "star",
+      "param": "innerRatio",
+      "default": 0.44,
+      "results": [
+        {
+          "value": 0.03,
+          "finite": true,
+          "min": 0,
+          "max": 0.9971702694892883,
+          "mae": 0.11492438657306694
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.15812826150168904
+        }
+      ]
+    },
+    {
+      "type": "star",
+      "param": "angle",
+      "default": 0,
+      "results": [
+        {
+          "value": -180,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.09660698650703933
+        },
+        {
+          "value": 180,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.09660698650703933
+        }
+      ]
+    },
+    {
+      "type": "voronoi",
+      "param": "pattern",
+      "default": "edges",
+      "results": [
+        {
+          "value": "cells",
+          "finite": true,
+          "min": 0,
+          "max": 0.9593546390533447,
+          "mae": 0.5115672669181769
+        },
+        {
+          "value": "distance",
+          "finite": true,
+          "min": 0,
+          "max": 0.9917812943458557,
+          "mae": 0.5350810052454307
+        }
+      ]
+    },
+    {
+      "type": "voronoi",
+      "param": "frequency",
+      "default": 8,
+      "results": [
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.35660932031110487
+        },
+        {
+          "value": 128,
+          "finite": true,
+          "min": 0.12910710275173187,
+          "max": 0.5449846386909485,
+          "mae": 0.38980070858015065
+        }
+      ]
+    },
+    {
+      "type": "voronoi",
+      "param": "jitter",
+      "default": 0.88,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 0.8517407178878784,
+          "mae": 0.31786274272024984
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.09945035922613954
+        }
+      ]
+    },
+    {
+      "type": "voronoi",
+      "param": "seam",
+      "default": 0.12,
+      "results": [
+        {
+          "value": 0.005,
+          "finite": true,
+          "min": 0,
+          "max": 0.5299696326255798,
+          "mae": 0.20493070378389355
+        },
+        {
+          "value": 0.8,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.7252771184704111
+        }
+      ]
+    },
+    {
+      "type": "voronoi",
+      "param": "seed",
+      "default": 0,
+      "results": [
+        {
+          "value": 999999,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.35677045713718925
+        }
+      ]
+    },
+    {
+      "type": "circle",
+      "param": "radius",
+      "default": 0.45,
+      "results": [
+        {
+          "value": 0.01,
+          "finite": true,
+          "min": 0,
+          "max": 0.2728932201862335,
+          "mae": 0.15886116842092532
+        },
+        {
+          "value": 0.95,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.5498486245568428
+        }
+      ]
+    },
+    {
+      "type": "ellipse",
+      "param": "rx",
+      "default": 0.5,
+      "results": [
+        {
+          "value": 0.01,
+          "finite": true,
+          "min": 0,
+          "max": 0.4796001613140106,
+          "mae": 0.09665260664446072
+        },
+        {
+          "value": 0.95,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.08841550688440394
+        }
+      ]
+    },
+    {
+      "type": "ellipse",
+      "param": "ry",
+      "default": 0.25,
+      "results": [
+        {
+          "value": 0.01,
+          "finite": true,
+          "min": 0,
+          "max": 0.4799000024795532,
+          "mae": 0.09488641076677595
+        },
+        {
+          "value": 0.95,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.2752232151251519
+        }
+      ]
+    },
+    {
+      "type": "roundedRect",
+      "param": "width",
+      "default": 0.9,
+      "results": [
+        {
+          "value": 0.001,
+          "finite": true,
+          "min": 0,
+          "max": 0.024000000208616257,
+          "mae": 0.1335317619337325
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.16497041873097057
+        }
+      ]
+    },
+    {
+      "type": "roundedRect",
+      "param": "height",
+      "default": 0.6,
+      "results": [
+        {
+          "value": 0.02,
+          "finite": true,
+          "min": 0,
+          "max": 0.47999998927116394,
+          "mae": 0.1291536657420996
+        },
+        {
+          "value": 1.9,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.29251220264349187
+        }
+      ]
+    },
+    {
+      "type": "roundedRect",
+      "param": "round",
+      "default": 0.08,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0013880067482306105
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.01799501164542663
+        }
+      ]
+    },
+    {
+      "type": "polygon",
+      "param": "sides",
+      "default": 6,
+      "results": [
+        {
+          "value": 3,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.06888898739796584
+        },
+        {
+          "value": 32,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.026427504963875335
+        }
+      ]
+    },
+    {
+      "type": "polygon",
+      "param": "radius",
+      "default": 0.45,
+      "results": [
+        {
+          "value": 0.01,
+          "finite": true,
+          "min": 0,
+          "max": 0.23267948627471924,
+          "mae": 0.1314524324924504
+        },
+        {
+          "value": 0.95,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.45466333692537675
+        }
+      ]
+    },
+    {
+      "type": "polygon",
+      "param": "angle",
+      "default": 0,
+      "results": [
+        {
+          "value": -180,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        },
+        {
+          "value": 180,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        }
+      ]
+    },
+    {
+      "type": "capsule",
+      "param": "length",
+      "default": 0.8,
+      "results": [
+        {
+          "value": 0.02,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.027355366742186662
+        },
+        {
+          "value": 1.9,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0377570200814969
+        }
+      ]
+    },
+    {
+      "type": "capsule",
+      "param": "radius",
+      "default": 0.07,
+      "results": [
+        {
+          "value": 0.01,
+          "finite": true,
+          "min": 0,
+          "max": 0.47999998927116394,
+          "mae": 0.02778515447345045
+        },
+        {
+          "value": 0.95,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.8774931911320891
+        }
+      ]
+    },
+    {
+      "type": "capsule",
+      "param": "angle",
+      "default": 0,
+      "results": [
+        {
+          "value": -180,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        },
+        {
+          "value": 180,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        }
+      ]
+    },
+    {
+      "type": "ring",
+      "param": "radius",
+      "default": 0.45,
+      "results": [
+        {
+          "value": 0.01,
+          "finite": true,
+          "min": 0,
+          "max": 0.5128931999206543,
+          "mae": 0.04983569876316728
+        },
+        {
+          "value": 0.95,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.15419946229667403
+        }
+      ]
+    },
+    {
+      "type": "ring",
+      "param": "width",
+      "default": 0.07,
+      "results": [
+        {
+          "value": 0.001,
+          "finite": true,
+          "min": 0,
+          "max": 0.47913917899131775,
+          "mae": 0.04524848684539191
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.2685233489610255
+        }
+      ]
+    },
+    {
+      "type": "linearGradient",
+      "param": "x",
+      "default": 0,
+      "results": [
+        {
+          "value": -2,
+          "finite": true,
+          "min": 1,
+          "max": 1,
+          "mae": 0.5000000000097012
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 0,
+          "mae": 0.4999999999902987
+        }
+      ]
+    },
+    {
+      "type": "linearGradient",
+      "param": "y",
+      "default": 0,
+      "results": [
+        {
+          "value": -2,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        }
+      ]
+    },
+    {
+      "type": "linearGradient",
+      "param": "angle",
+      "default": 0,
+      "results": [
+        {
+          "value": -180,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.7500000000194026
+        },
+        {
+          "value": 180,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.7500000000194026
+        }
+      ]
+    },
+    {
+      "type": "linearGradient",
+      "param": "width",
+      "default": 1,
+      "results": [
+        {
+          "value": 0.001,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.12499999999029872
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0.0052083334885537624,
+          "max": 0.9947916865348816,
+          "mae": 0.12500000000485065
+        }
+      ]
+    },
+    {
+      "type": "radialGradient",
+      "param": "x",
+      "default": 0,
+      "results": [
+        {
+          "value": -2,
+          "finite": true,
+          "min": 0,
+          "max": 0,
+          "mae": 0.09424735951405536
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 0,
+          "mae": 0.09424735951405536
+        }
+      ]
+    },
+    {
+      "type": "radialGradient",
+      "param": "y",
+      "default": 0,
+      "results": [
+        {
+          "value": -2,
+          "finite": true,
+          "min": 0,
+          "max": 0,
+          "mae": 0.09424735951405536
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 0,
+          "mae": 0.09424735951405536
+        }
+      ]
+    },
+    {
+      "type": "radialGradient",
+      "param": "radius",
+      "default": 0.6,
+      "results": [
+        {
+          "value": 0.01,
+          "finite": true,
+          "min": 0,
+          "max": 0,
+          "mae": 0.09424735951405536
+        },
+        {
+          "value": 0.95,
+          "finite": true,
+          "min": 0,
+          "max": 0.9844932556152344,
+          "mae": 0.14202381839990924
+        }
+      ]
+    },
+    {
+      "type": "radialGradient",
+      "param": "exponent",
+      "default": 1,
+      "results": [
+        {
+          "value": 0.05,
+          "finite": true,
+          "min": 0,
+          "max": 0.9987578392028809,
+          "mae": 0.16865581908819471
+        },
+        {
+          "value": 5,
+          "finite": true,
+          "min": 0,
+          "max": 0.8831203579902649,
+          "mae": 0.08078465267391449
+        }
+      ]
+    },
+    {
+      "type": "noise",
+      "param": "mode",
+      "default": "fBm",
+      "results": [
+        {
+          "value": "value",
+          "finite": true,
+          "min": 0.009331397712230682,
+          "max": 0.9897012114524841,
+          "mae": 0.0972469366703687
+        }
+      ]
+    },
+    {
+      "type": "noise",
+      "param": "frequency",
+      "default": 6,
+      "results": [
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0.34799033403396606,
+          "max": 0.8225401043891907,
+          "mae": 0.12749486809480004
+        },
+        {
+          "value": 128,
+          "finite": true,
+          "min": 0.046303700655698776,
+          "max": 0.9281305074691772,
+          "mae": 0.14785596307734117
+        }
+      ]
+    },
+    {
+      "type": "noise",
+      "param": "octaves",
+      "default": 4,
+      "results": [
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0.009331397712230682,
+          "max": 0.9897012114524841,
+          "mae": 0.0972469366703687
+        },
+        {
+          "value": 8,
+          "finite": true,
+          "min": 0.14605331420898438,
+          "max": 0.8540623188018799,
+          "mae": 0.010423026109088419
+        }
+      ]
+    },
+    {
+      "type": "noise",
+      "param": "gain",
+      "default": 0.5,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0.009331397712230682,
+          "max": 0.9897012114524841,
+          "mae": 0.0972469366703687
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0.16323719918727875,
+          "max": 0.7941701412200928,
+          "mae": 0.05743716601541059
+        }
+      ]
+    },
+    {
+      "type": "noise",
+      "param": "lacunarity",
+      "default": 2,
+      "results": [
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0.07999693602323532,
+          "max": 0.8413423895835876,
+          "mae": 0.07109240620775381
+        },
+        {
+          "value": 4,
+          "finite": true,
+          "min": 0.09550191462039948,
+          "max": 0.8815550804138184,
+          "mae": 0.07596359603727858
+        }
+      ]
+    },
+    {
+      "type": "noise",
+      "param": "seed",
+      "default": 0,
+      "results": [
+        {
+          "value": 999999,
+          "finite": true,
+          "min": 0.14754509925842285,
+          "max": 0.8339665532112122,
+          "mae": 0.13076115441637942
+        }
+      ]
+    },
+    {
+      "type": "spline",
+      "param": "thickness",
+      "default": 0.04,
+      "results": [
+        {
+          "value": 0.002,
+          "finite": true,
+          "min": 0,
+          "max": 0.1894371509552002,
+          "mae": 0.01616009111542856
+        },
+        {
+          "value": 0.15,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0532021236531869
+        }
+      ]
+    },
+    {
+      "type": "spline",
+      "param": "taper",
+      "default": 0.96,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0157133160346853
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0006312269477904112
+        }
+      ]
+    },
+    {
+      "type": "spline",
+      "param": "x0",
+      "default": 0,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.03600165737621966
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.035746725108500264
+        }
+      ]
+    },
+    {
+      "type": "spline",
+      "param": "y0",
+      "default": -0.78,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.00969935281126608
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.027080504571358688
+        }
+      ]
+    },
+    {
+      "type": "spline",
+      "param": "x1",
+      "default": -0.22,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.03253384666532434
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.03430433122871869
+        }
+      ]
+    },
+    {
+      "type": "spline",
+      "param": "y1",
+      "default": -0.16,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.019914523491883704
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.016283233610153047
+        }
+      ]
+    },
+    {
+      "type": "spline",
+      "param": "x2",
+      "default": 0.24,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.02886185136650157
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0267420637018808
+        }
+      ]
+    },
+    {
+      "type": "spline",
+      "param": "y2",
+      "default": 0.32,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.019829358113990263
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.011653292292859559
+        }
+      ]
+    },
+    {
+      "type": "spline",
+      "param": "x3",
+      "default": 0,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.01996237196556984
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.019674853571628778
+        }
+      ]
+    },
+    {
+      "type": "spline",
+      "param": "y3",
+      "default": 0.76,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.012807952062202175
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0042961122200419295
+        }
+      ]
+    },
+    {
+      "type": "blade",
+      "param": "thickness",
+      "default": 0.045,
+      "results": [
+        {
+          "value": 0.002,
+          "finite": true,
+          "min": 0,
+          "max": 0.1906033456325531,
+          "mae": 0.021969658217838313
+        },
+        {
+          "value": 0.15,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0597571223572686
+        }
+      ]
+    },
+    {
+      "type": "blade",
+      "param": "taper",
+      "default": 1,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.011847647049307852
+        }
+      ]
+    },
+    {
+      "type": "blade",
+      "param": "x0",
+      "default": 0,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.05003110901825241
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.04610677912438001
+        }
+      ]
+    },
+    {
+      "type": "blade",
+      "param": "y0",
+      "default": -0.78,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.009957185254052092
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.03949746954526745
+        }
+      ]
+    },
+    {
+      "type": "blade",
+      "param": "x1",
+      "default": 0,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.04841326787675371
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.04310805645915631
+        }
+      ]
+    },
+    {
+      "type": "blade",
+      "param": "y1",
+      "default": -0.16,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.03562278375908237
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.02611856499124264
+        }
+      ]
+    },
+    {
+      "type": "blade",
+      "param": "x2",
+      "default": 0.18,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.04240949499540471
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.03444614497534025
+        }
+      ]
+    },
+    {
+      "type": "blade",
+      "param": "y2",
+      "default": 0.32,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.03163477492718888
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.020222672649055085
+        }
+      ]
+    },
+    {
+      "type": "blade",
+      "param": "x3",
+      "default": 0.52,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.029727934817300492
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.02042719981731504
+        }
+      ]
+    },
+    {
+      "type": "blade",
+      "param": "y3",
+      "default": 0.54,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.02090898423234143
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.014003067554881454
+        }
+      ]
+    },
+    {
+      "type": "leaf",
+      "param": "breadth",
+      "default": 0.32,
+      "results": [
+        {
+          "value": 0.04,
+          "finite": true,
+          "min": 0,
+          "max": 0.9972155094146729,
+          "mae": 0.12385005799458465
+        },
+        {
+          "value": 0.95,
+          "finite": true,
+          "min": 0,
+          "max": 0.9996416568756104,
+          "mae": 0.282582141019197
+        }
+      ]
+    },
+    {
+      "type": "leaf",
+      "param": "profile",
+      "default": "oval",
+      "results": [
+        {
+          "value": "lance",
+          "finite": true,
+          "min": 0,
+          "max": 0.9996092915534973,
+          "mae": 0.03018071982983707
+        },
+        {
+          "value": "lobed",
+          "finite": true,
+          "min": 0,
+          "max": 0.9988676905632019,
+          "mae": 0.03201452020503995
+        },
+        {
+          "value": "needle",
+          "finite": true,
+          "min": 0,
+          "max": 0.9993559122085571,
+          "mae": 0.07772786754261081
+        }
+      ]
+    },
+    {
+      "type": "leaf",
+      "param": "teeth",
+      "default": 0,
+      "results": [
+        {
+          "value": 0.45,
+          "finite": true,
+          "min": 0,
+          "max": 0.9997815489768982,
+          "mae": 0.03253317336525975
+        }
+      ]
+    },
+    {
+      "type": "leaf",
+      "param": "veins",
+      "default": 0.62,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0358931710684879
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 0.9997461438179016,
+          "mae": 0.021999040469785944
+        }
+      ]
+    },
+    {
+      "type": "leaf",
+      "param": "x0",
+      "default": 0,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 0.9998903274536133,
+          "mae": 0.13423508945723167
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 0.9999942779541016,
+          "mae": 0.14382960511526713
+        }
+      ]
+    },
+    {
+      "type": "leaf",
+      "param": "y0",
+      "default": -0.78,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 0.9998866319656372,
+          "mae": 0.031023271672893316
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 0.9997444748878479,
+          "mae": 0.11733387471435384
+        }
+      ]
+    },
+    {
+      "type": "leaf",
+      "param": "x1",
+      "default": -0.12,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 0.9999529123306274,
+          "mae": 0.1643683450594027
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 0.9999504685401917,
+          "mae": 0.21125322050001058
+        }
+      ]
+    },
+    {
+      "type": "leaf",
+      "param": "y1",
+      "default": -0.16,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 0.999995768070221,
+          "mae": 0.02648539277854272
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 0.9998447299003601,
+          "mae": 0.030673629546072334
+        }
+      ]
+    },
+    {
+      "type": "leaf",
+      "param": "x2",
+      "default": 0.04,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 0.9999080300331116,
+          "mae": 0.1797242645924497
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 0.9999921917915344,
+          "mae": 0.16950011012118515
+        }
+      ]
+    },
+    {
+      "type": "leaf",
+      "param": "y2",
+      "default": 0.32,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 0.9997340440750122,
+          "mae": 0.056747836681703724
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 0.9998783469200134,
+          "mae": 0.029449063818901777
+        }
+      ]
+    },
+    {
+      "type": "leaf",
+      "param": "x3",
+      "default": 0.21,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 0.9998767375946045,
+          "mae": 0.13515039444124946
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 0.9996868968009949,
+          "mae": 0.10747576654992169
+        }
+      ]
+    },
+    {
+      "type": "leaf",
+      "param": "y3",
+      "default": 0.76,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 0.9999914765357971,
+          "mae": 0.10424690119948031
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 0.9996041655540466,
+          "mae": 0.0329977875484878
+        }
+      ]
+    },
+    {
+      "type": "directionalBlur",
+      "param": "distance",
+      "default": 0.22,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.008377712868372732
+        },
+        {
+          "value": 1.5,
+          "finite": true,
+          "min": 0,
+          "max": 0.5461716651916504,
+          "mae": 0.058059650590394085
+        }
+      ]
+    },
+    {
+      "type": "directionalBlur",
+      "param": "angle",
+      "default": 0,
+      "results": [
+        {
+          "value": -180,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        },
+        {
+          "value": 180,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        }
+      ]
+    },
+    {
+      "type": "transform",
+      "param": "x",
+      "default": 0,
+      "results": [
+        {
+          "value": -2,
+          "finite": true,
+          "min": 0,
+          "max": 0,
+          "mae": 0.06443916481172589
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 0,
+          "mae": 0.06443916481172589
+        }
+      ]
+    },
+    {
+      "type": "transform",
+      "param": "y",
+      "default": 0,
+      "results": [
+        {
+          "value": -2,
+          "finite": true,
+          "min": 0,
+          "max": 0,
+          "mae": 0.06443916481172589
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 0,
+          "mae": 0.06443916481172589
+        }
+      ]
+    },
+    {
+      "type": "transform",
+      "param": "angle",
+      "default": 0,
+      "results": [
+        {
+          "value": -180,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 2.8003100019116732e-18
+        },
+        {
+          "value": 180,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 2.800310013400291e-18
+        }
+      ]
+    },
+    {
+      "type": "transform",
+      "param": "sx",
+      "default": 1,
+      "results": [
+        {
+          "value": 0.05,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.06083784390890893
+        },
+        {
+          "value": 5,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.1272741928995755
+        }
+      ]
+    },
+    {
+      "type": "transform",
+      "param": "sy",
+      "default": 1,
+      "results": [
+        {
+          "value": 0.05,
+          "finite": true,
+          "min": 0,
+          "max": 0.2984347641468048,
+          "mae": 0.0638311953476255
+        },
+        {
+          "value": 5,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.25532478137049314
+        }
+      ]
+    },
+    {
+      "type": "transform",
+      "param": "px",
+      "default": 0,
+      "results": [
+        {
+          "value": -2,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        }
+      ]
+    },
+    {
+      "type": "transform",
+      "param": "py",
+      "default": 0,
+      "results": [
+        {
+          "value": -2,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        }
+      ]
+    },
+    {
+      "type": "linearArray",
+      "param": "count",
+      "default": 5,
+      "results": [
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.08693094886995015
+        },
+        {
+          "value": 64,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.04819057982230232
+        }
+      ]
+    },
+    {
+      "type": "linearArray",
+      "param": "dx",
+      "default": 0.22,
+      "results": [
+        {
+          "value": -2,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.08693094886995015
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.08693094886995015
+        }
+      ]
+    },
+    {
+      "type": "linearArray",
+      "param": "dy",
+      "default": 0,
+      "results": [
+        {
+          "value": -2,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.08693094886995015
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.08693094886995015
+        }
+      ]
+    },
+    {
+      "type": "linearArray",
+      "param": "centred",
+      "default": true,
+      "results": [
+        {
+          "value": false,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.06653587071236365
+        }
+      ]
+    },
+    {
+      "type": "gridArray",
+      "param": "cols",
+      "default": 5,
+      "results": [
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.3484664735539506
+        },
+        {
+          "value": 64,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0962439046925283
+        }
+      ]
+    },
+    {
+      "type": "gridArray",
+      "param": "rows",
+      "default": 5,
+      "results": [
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.44066911319128443
+        },
+        {
+          "value": 64,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.305298422580462
+        }
+      ]
+    },
+    {
+      "type": "gridArray",
+      "param": "spacingX",
+      "default": 0.25,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.3484664735539506
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.2699806160017033
+        }
+      ]
+    },
+    {
+      "type": "gridArray",
+      "param": "spacingY",
+      "default": 0.25,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.44066911319128443
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.6035747515569609
+        }
+      ]
+    },
+    {
+      "type": "gridArray",
+      "param": "stagger",
+      "default": 0,
+      "results": [
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.04477057930247005
+        }
+      ]
+    },
+    {
+      "type": "radialArray",
+      "param": "count",
+      "default": 8,
+      "results": [
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.42116662437133023
+        },
+        {
+          "value": 64,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.21707336854797177
+        }
+      ]
+    },
+    {
+      "type": "radialArray",
+      "param": "radius",
+      "default": 0.55,
+      "results": [
+        {
+          "value": 0.01,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.40178117154381554
+        },
+        {
+          "value": 0.95,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.4746313702061242
+        }
+      ]
+    },
+    {
+      "type": "radialArray",
+      "param": "phase",
+      "default": 0,
+      "results": [
+        {
+          "value": -180,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 6.467526371399183e-12
+        },
+        {
+          "value": 180,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 2.910384193658216e-11
+        }
+      ]
+    },
+    {
+      "type": "radialArray",
+      "param": "arc",
+      "default": 360,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.42116662437133023
+        }
+      ]
+    },
+    {
+      "type": "radialArray",
+      "param": "orient",
+      "default": "radial",
+      "results": [
+        {
+          "value": "tangent",
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.24182948634057133
+        },
+        {
+          "value": "fixed",
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.16672009888305991
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "param": "count",
+      "default": 40,
+      "results": [
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 0.867680549621582,
+          "mae": 0.10297151125944189
+        },
+        {
+          "value": 1024,
+          "finite": true,
+          "min": 0,
+          "max": 0.9998311400413513,
+          "mae": 0.3254992449057978
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "param": "zone",
+      "default": "disk",
+      "results": [
+        {
+          "value": "rect",
+          "finite": true,
+          "min": 0,
+          "max": 0.9986743330955505,
+          "mae": 0.1566957546263
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "param": "radius",
+      "default": 0.7,
+      "results": [
+        {
+          "value": 0.01,
+          "finite": true,
+          "min": 0,
+          "max": 0.9986743330955505,
+          "mae": 0.11022606216422072
+        },
+        {
+          "value": 0.95,
+          "finite": true,
+          "min": 0,
+          "max": 0.9986743330955505,
+          "mae": 0.17306050028496467
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "param": "sizeMin",
+      "default": 0.1,
+      "results": [
+        {
+          "value": 0.001,
+          "finite": true,
+          "min": 0,
+          "max": 0.9986743330955505,
+          "mae": 0.01876016494385471
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 0.9986743330955505,
+          "mae": 0.8026868662400408
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "param": "sizeMax",
+      "default": 0.35,
+      "results": [
+        {
+          "value": 0.001,
+          "finite": true,
+          "min": 0,
+          "max": 0.9986743330955505,
+          "mae": 0.0873617846812636
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 0.9986743330955505,
+          "mae": 0.6296259401671173
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "param": "angleMin",
+      "default": -180,
+      "results": [
+        {
+          "value": 180,
+          "finite": true,
+          "min": 0,
+          "max": 0.9986743330955505,
+          "mae": 0.05298868494241063
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "param": "angleMax",
+      "default": 180,
+      "results": [
+        {
+          "value": -180,
+          "finite": true,
+          "min": 0,
+          "max": 0.9986743330955505,
+          "mae": 0.05298868494241063
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "param": "intensityMin",
+      "default": 0.6,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 0.9966858625411987,
+          "mae": 0.04020695803843309
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.027268454108709348
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "param": "intensityMax",
+      "default": 1,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 0.6000000238418579,
+          "mae": 0.026213959041869295
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "param": "mode",
+      "default": "uniform",
+      "results": [
+        {
+          "value": "cluster",
+          "finite": true,
+          "min": 0,
+          "max": 0.9986743330955505,
+          "mae": 0.12313421808287082
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "param": "localSeed",
+      "default": 0,
+      "results": [
+        {
+          "value": 999999,
+          "finite": true,
+          "min": 0,
+          "max": 0.9986743330955505,
+          "mae": 0
+        }
+      ]
+    },
+    {
+      "type": "mirror",
+      "param": "axis",
+      "default": "X",
+      "results": [
+        {
+          "value": "Y",
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 8.37714321086345e-19
+        },
+        {
+          "value": "both",
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        }
+      ]
+    },
+    {
+      "type": "mirror",
+      "param": "px",
+      "default": 0,
+      "results": [
+        {
+          "value": -2,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 8.37714321086345e-19
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 8.37714321086345e-19
+        }
+      ]
+    },
+    {
+      "type": "mirror",
+      "param": "py",
+      "default": 0,
+      "results": [
+        {
+          "value": -2,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        }
+      ]
+    },
+    {
+      "type": "mirror",
+      "param": "keepOriginal",
+      "default": true,
+      "results": [
+        {
+          "value": false,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        }
+      ]
+    },
+    {
+      "type": "noiseWarp",
+      "param": "strength",
+      "default": 0.08,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.010323011529798976
+        },
+        {
+          "value": 0.5,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.04256269153189941
+        }
+      ]
+    },
+    {
+      "type": "noiseWarp",
+      "param": "freq",
+      "default": 6,
+      "results": [
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.011188634351342664
+        },
+        {
+          "value": 128,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.013019759511722542
+        }
+      ]
+    },
+    {
+      "type": "noiseWarp",
+      "param": "octaves",
+      "default": 3,
+      "results": [
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0056013620659456365
+        },
+        {
+          "value": 8,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0015314048215573609
+        }
+      ]
+    },
+    {
+      "type": "noiseWarp",
+      "param": "seed",
+      "default": 0,
+      "results": [
+        {
+          "value": 999999,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        }
+      ]
+    },
+    {
+      "type": "erode",
+      "param": "radius",
+      "default": 0.02,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.012265212788608752
+        },
+        {
+          "value": 0.2,
+          "finite": true,
+          "min": 0,
+          "max": 0,
+          "mae": 0.05217395202311713
+        }
+      ]
+    },
+    {
+      "type": "dilate",
+      "param": "radius",
+      "default": 0.02,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.013133268344164308
+        },
+        {
+          "value": 0.2,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.15726191509747878
+        }
+      ]
+    },
+    {
+      "type": "bevel",
+      "param": "width",
+      "default": 0.06,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.01529937999728443
+        },
+        {
+          "value": 0.3,
+          "finite": true,
+          "min": 0,
+          "max": 0.7314339280128479,
+          "mae": 0.03560605489787526
+        }
+      ]
+    },
+    {
+      "type": "bevel",
+      "param": "curve",
+      "default": "smooth",
+      "results": [
+        {
+          "value": "linear",
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0019152772664609882
+        }
+      ]
+    },
+    {
+      "type": "bevel",
+      "param": "threshold",
+      "default": 0.5,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0.07995688915252686,
+          "max": 1,
+          "mae": 0.892142640801871
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.004777770631739663
+        }
+      ]
+    },
+    {
+      "type": "bevel",
+      "param": "top",
+      "default": 1,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 0,
+          "mae": 0.049118553301216
+        }
+      ]
+    },
+    {
+      "type": "dome",
+      "param": "width",
+      "default": 0.2,
+      "results": [
+        {
+          "value": 0.001,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.026405786878765665
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 0.3145764470100403,
+          "mae": 0.02557054924060746
+        }
+      ]
+    },
+    {
+      "type": "dome",
+      "param": "exponent",
+      "default": 0.5,
+      "results": [
+        {
+          "value": 0.05,
+          "finite": true,
+          "min": 0,
+          "max": 0.9994765520095825,
+          "mae": 0.0225924406258855
+        },
+        {
+          "value": 5,
+          "finite": true,
+          "min": 0,
+          "max": 0.9489904642105103,
+          "mae": 0.03187846862990029
+        }
+      ]
+    },
+    {
+      "type": "dome",
+      "param": "threshold",
+      "default": 0.5,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0.2282177358865738,
+          "max": 1,
+          "mae": 0.8381883597046706
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 0.9409658312797546,
+          "mae": 0.004004529864889466
+        }
+      ]
+    },
+    {
+      "type": "blur",
+      "param": "sigma",
+      "default": 0.015,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0031934048010916326
+        },
+        {
+          "value": 0.15,
+          "finite": true,
+          "min": 0,
+          "max": 0.7657715678215027,
+          "mae": 0.05038279327038685
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "param": "inBlack",
+      "default": 0,
+      "results": [
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.006279442589503661
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "param": "inWhite",
+      "default": 1,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.006741390743829672
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "param": "gamma",
+      "default": 1,
+      "results": [
+        {
+          "value": 0.1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.005541560310250442
+        },
+        {
+          "value": 5,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.00455386922355198
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "param": "outBlack",
+      "default": 0,
+      "results": [
+        {
+          "value": 1,
+          "finite": true,
+          "min": 1,
+          "max": 1,
+          "mae": 0.9355608351882742
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "param": "outWhite",
+      "default": 1,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 0,
+          "mae": 0.06443916481172589
+        }
+      ]
+    },
+    {
+      "type": "invert",
+      "param": "amount",
+      "default": 1,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.9926937774798716
+        }
+      ]
+    },
+    {
+      "type": "threshold",
+      "param": "cutoff",
+      "default": 0.5,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0.5,
+          "max": 1,
+          "mae": 0.47165646091000074
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 0.5,
+          "mae": 0.03484104778100219
+        }
+      ]
+    },
+    {
+      "type": "threshold",
+      "param": "softness",
+      "default": 0.04,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.00011882555877996815
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0027696817320853975
+        }
+      ]
+    },
+    {
+      "type": "noiseMultiply",
+      "param": "amount",
+      "default": 0.3,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.009703066672247788
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 0.8666234612464905,
+          "mae": 0.022640488958586502
+        }
+      ]
+    },
+    {
+      "type": "noiseMultiply",
+      "param": "frequency",
+      "default": 48,
+      "results": [
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 0.9404463768005371,
+          "mae": 0.004154424273716965
+        },
+        {
+          "value": 128,
+          "finite": true,
+          "min": 0,
+          "max": 0.9905984997749329,
+          "mae": 0.003204978696077079
+        }
+      ]
+    },
+    {
+      "type": "noiseMultiply",
+      "param": "octaves",
+      "default": 2,
+      "results": [
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 0.9733670949935913,
+          "mae": 0.0017157729860425913
+        },
+        {
+          "value": 8,
+          "finite": true,
+          "min": 0,
+          "max": 0.9481341242790222,
+          "mae": 0.0008395076832433309
+        }
+      ]
+    },
+    {
+      "type": "noiseMultiply",
+      "param": "seed",
+      "default": 0,
+      "results": [
+        {
+          "value": 999999,
+          "finite": true,
+          "min": 0,
+          "max": 0.9599870443344116,
+          "mae": 0
+        }
+      ]
+    },
+    {
+      "type": "falloff",
+      "param": "shape",
+      "default": "circle",
+      "results": [
+        {
+          "value": "ellipse",
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        },
+        {
+          "value": "rect",
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        }
+      ]
+    },
+    {
+      "type": "falloff",
+      "param": "inner",
+      "default": 0.5,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 0.9991093277931213,
+          "mae": 0.010929171369449856
+        },
+        {
+          "value": 1.999,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        }
+      ]
+    },
+    {
+      "type": "falloff",
+      "param": "outer",
+      "default": 0.85,
+      "results": [
+        {
+          "value": 0.001,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        }
+      ]
+    },
+    {
+      "type": "falloff",
+      "param": "x",
+      "default": 0,
+      "results": [
+        {
+          "value": -2,
+          "finite": true,
+          "min": 0,
+          "max": 0,
+          "mae": 0.06443916481172589
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 0,
+          "mae": 0.06443916481172589
+        }
+      ]
+    },
+    {
+      "type": "falloff",
+      "param": "y",
+      "default": 0,
+      "results": [
+        {
+          "value": -2,
+          "finite": true,
+          "min": 0,
+          "max": 0,
+          "mae": 0.06443916481172589
+        },
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 0,
+          "mae": 0.06443916481172589
+        }
+      ]
+    },
+    {
+      "type": "falloff",
+      "param": "aspect",
+      "default": 1,
+      "results": [
+        {
+          "value": 0.05,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        },
+        {
+          "value": 5,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0
+        }
+      ]
+    },
+    {
+      "type": "twist",
+      "param": "angle",
+      "default": 60,
+      "results": [
+        {
+          "value": -180,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.05127193491481011
+        },
+        {
+          "value": 180,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.043988871608353484
+        }
+      ]
+    },
+    {
+      "type": "twist",
+      "param": "radius",
+      "default": 0.8,
+      "results": [
+        {
+          "value": 0.01,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.02419596359888803
+        },
+        {
+          "value": 0.95,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.005091914733131691
+        }
+      ]
+    },
+    {
+      "type": "posterize",
+      "param": "steps",
+      "default": 5,
+      "results": [
+        {
+          "value": 2,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0037977430555555555
+        },
+        {
+          "value": 64,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.000887001238071308
+        }
+      ]
+    },
+    {
+      "type": "clump",
+      "param": "shoots",
+      "default": 17,
+      "results": [
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 0.8245004415512085,
+          "mae": 0.09768655414464117
+        },
+        {
+          "value": 90,
+          "finite": true,
+          "min": 0,
+          "max": 0.9983341693878174,
+          "mae": 0.14861603435890125
+        }
+      ]
+    },
+    {
+      "type": "clump",
+      "param": "spread",
+      "default": 42,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 0.9939128160476685,
+          "mae": 0.09792904936897331
+        },
+        {
+          "value": 100,
+          "finite": true,
+          "min": 0,
+          "max": 0.9939128160476685,
+          "mae": 0.13505743650706137
+        }
+      ]
+    },
+    {
+      "type": "clump",
+      "param": "base",
+      "default": 0.22,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 0.9939128160476685,
+          "mae": 0.09137822744687835
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 0.9939128160476685,
+          "mae": 0.1353374220867699
+        }
+      ]
+    },
+    {
+      "type": "clump",
+      "param": "variation",
+      "default": 0.39,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 0.9939128160476685,
+          "mae": 0.08984794097957484
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 0.9939128160476685,
+          "mae": 0.06246507151869688
+        }
+      ]
+    },
+    {
+      "type": "clump",
+      "param": "seed",
+      "default": 0,
+      "results": [
+        {
+          "value": 999999,
+          "finite": true,
+          "min": 0,
+          "max": 0.9925158023834229,
+          "mae": 0.09153108115915781
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "param": "branches",
+      "default": 9,
+      "results": [
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.008581983675159992
+        },
+        {
+          "value": 36,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.029335925579933548
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "param": "start",
+      "default": 0.28,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.017408565853445326
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.008779943645903485
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "param": "end",
+      "default": 0.94,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.013204786050058223
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.009915395717447003
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "param": "reach",
+      "default": 0.39,
+      "results": [
+        {
+          "value": 0.02,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.008301200985543902
+        },
+        {
+          "value": 1.3,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.026011078544374615
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "param": "angle",
+      "default": 48,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.009033190128775459
+        },
+        {
+          "value": 160,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.009356090444170049
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "param": "bend",
+      "default": 0.28,
+      "results": [
+        {
+          "value": -1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.011931073383064157
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.013794999831791048
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "param": "variation",
+      "default": 0.32,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.01007684948621722
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.010746141185090133
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "param": "shrink",
+      "default": 0.61,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.008336159817493657
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.005795251228745555
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "param": "paired",
+      "default": false,
+      "results": [
+        {
+          "value": true,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.008050657187166306
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "param": "seed",
+      "default": 0,
+      "results": [
+        {
+          "value": 999999,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.007371215460201104
+        }
+      ]
+    },
+    {
+      "type": "foliage",
+      "param": "density",
+      "default": 14,
+      "results": [
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.002660096561461008
+        },
+        {
+          "value": 80,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.00861895164361057
+        }
+      ]
+    },
+    {
+      "type": "foliage",
+      "param": "start",
+      "default": 0.18,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.00407390233774802
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.002990749785769569
+        }
+      ]
+    },
+    {
+      "type": "foliage",
+      "param": "end",
+      "default": 0.98,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.002912071851925349
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.002167268592630636
+        }
+      ]
+    },
+    {
+      "type": "foliage",
+      "param": "leafSize",
+      "default": 0.105,
+      "results": [
+        {
+          "value": 0.01,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0023973346266454123
+        },
+        {
+          "value": 0.65,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.12088719834203705
+        }
+      ]
+    },
+    {
+      "type": "foliage",
+      "param": "breadth",
+      "default": 0.36,
+      "results": [
+        {
+          "value": 0.04,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0016269450197796687
+        },
+        {
+          "value": 0.95,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.003552516531777251
+        }
+      ]
+    },
+    {
+      "type": "foliage",
+      "param": "angle",
+      "default": 48,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0025549183242724715
+        },
+        {
+          "value": 160,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.003074447883641874
+        }
+      ]
+    },
+    {
+      "type": "foliage",
+      "param": "profile",
+      "default": "oval",
+      "results": [
+        {
+          "value": "lance",
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0004991100151730481
+        },
+        {
+          "value": "lobed",
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.00045690945525065117
+        },
+        {
+          "value": "needle",
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0011412679494040073
+        }
+      ]
+    },
+    {
+      "type": "foliage",
+      "param": "variation",
+      "default": 0.39,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0026274053201026013
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.002465377256460973
+        }
+      ]
+    },
+    {
+      "type": "foliage",
+      "param": "shade",
+      "default": 0.38,
+      "results": [
+        {
+          "value": 0,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0006007371380797445
+        },
+        {
+          "value": 1,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0009115732235740223
+        }
+      ]
+    },
+    {
+      "type": "foliage",
+      "param": "paired",
+      "default": false,
+      "results": [
+        {
+          "value": true,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.0019308478327325752
+        }
+      ]
+    },
+    {
+      "type": "foliage",
+      "param": "seed",
+      "default": 0,
+      "results": [
+        {
+          "value": 999999,
+          "finite": true,
+          "min": 0,
+          "max": 1,
+          "mae": 0.002204424809052499
+        }
+      ]
+    }
+  ]
+}

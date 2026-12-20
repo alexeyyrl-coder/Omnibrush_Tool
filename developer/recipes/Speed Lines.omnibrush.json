@@ -1,0 +1,92 @@
+{
+  "name": "Speed Lines",
+  "layers": [
+    {
+      "id": "l339",
+      "source": {
+        "type": "capsule",
+        "params": {
+          "length": 0.41,
+          "radius": 0.013,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m334"
+      },
+      "modifiers": [
+        {
+          "type": "scatter",
+          "params": {
+            "count": 50,
+            "zone": "disk",
+            "radius": 0.62,
+            "sizeMin": 0.25,
+            "sizeMax": 1,
+            "angleMin": 0,
+            "angleMax": 0,
+            "intensityMin": 0.6,
+            "intensityMax": 1,
+            "mode": "uniform",
+            "localSeed": 0
+          },
+          "enabled": true,
+          "id": "m335"
+        },
+        {
+          "type": "directionalBlur",
+          "params": {
+            "distance": 0.41,
+            "angle": 0
+          },
+          "enabled": true,
+          "id": "m336"
+        },
+        {
+          "type": "transform",
+          "params": {
+            "x": 0,
+            "y": 0,
+            "angle": -23,
+            "sx": 0.84,
+            "sy": 0.72,
+            "px": 0,
+            "py": 0
+          },
+          "enabled": true,
+          "id": "m337"
+        },
+        {
+          "type": "levels",
+          "params": {
+            "inBlack": 0,
+            "inWhite": 0.55,
+            "gamma": 1,
+            "outBlack": 0,
+            "outWhite": 1
+          },
+          "enabled": true,
+          "id": "m338"
+        }
+      ],
+      "name": "Capsule",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Peinture"
+}

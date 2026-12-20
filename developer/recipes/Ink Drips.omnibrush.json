@@ -1,0 +1,438 @@
+{
+  "name": "Ink Drips",
+  "layers": [
+    {
+      "id": "l368",
+      "source": {
+        "type": "ellipse",
+        "params": {
+          "rx": 0.56,
+          "ry": 0.19
+        },
+        "enabled": true,
+        "id": "m365"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.074,
+            "freq": 6,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m366"
+        },
+        {
+          "type": "transform",
+          "params": {
+            "x": 0,
+            "y": 0.39,
+            "angle": 0,
+            "sx": 1,
+            "sy": 1,
+            "px": 0,
+            "py": 0
+          },
+          "enabled": true,
+          "id": "m367"
+        }
+      ],
+      "name": "Ellipse",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l372",
+      "source": {
+        "type": "capsule",
+        "params": {
+          "length": 0.52,
+          "radius": 0.024,
+          "angle": 90
+        },
+        "enabled": true,
+        "id": "m369"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.009,
+            "freq": 7,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m370"
+        },
+        {
+          "type": "transform",
+          "params": {
+            "x": -0.378,
+            "y": 0.13,
+            "angle": 0,
+            "sx": 1,
+            "sy": 1,
+            "px": 0,
+            "py": 0
+          },
+          "enabled": true,
+          "id": "m371"
+        }
+      ],
+      "name": "Capsule",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l375",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.046
+        },
+        "enabled": true,
+        "id": "m373"
+      },
+      "modifiers": [
+        {
+          "type": "transform",
+          "params": {
+            "x": -0.378,
+            "y": -0.13,
+            "angle": 0,
+            "sx": 1,
+            "sy": 1,
+            "px": 0,
+            "py": 0
+          },
+          "enabled": true,
+          "id": "m374"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l379",
+      "source": {
+        "type": "capsule",
+        "params": {
+          "length": 0.94,
+          "radius": 0.027,
+          "angle": 90
+        },
+        "enabled": true,
+        "id": "m376"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.009,
+            "freq": 7,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m377"
+        },
+        {
+          "type": "transform",
+          "params": {
+            "x": -0.189,
+            "y": -0.07999999999999996,
+            "angle": 0,
+            "sx": 1,
+            "sy": 1,
+            "px": 0,
+            "py": 0
+          },
+          "enabled": true,
+          "id": "m378"
+        }
+      ],
+      "name": "Capsule",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l382",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.05
+        },
+        "enabled": true,
+        "id": "m380"
+      },
+      "modifiers": [
+        {
+          "type": "transform",
+          "params": {
+            "x": -0.189,
+            "y": -0.5499999999999999,
+            "angle": 0,
+            "sx": 1,
+            "sy": 1,
+            "px": 0,
+            "py": 0
+          },
+          "enabled": true,
+          "id": "m381"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l386",
+      "source": {
+        "type": "capsule",
+        "params": {
+          "length": 0.41,
+          "radius": 0.03,
+          "angle": 90
+        },
+        "enabled": true,
+        "id": "m383"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.009,
+            "freq": 7,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m384"
+        },
+        {
+          "type": "transform",
+          "params": {
+            "x": 0,
+            "y": 0.18500000000000003,
+            "angle": 0,
+            "sx": 1,
+            "sy": 1,
+            "px": 0,
+            "py": 0
+          },
+          "enabled": true,
+          "id": "m385"
+        }
+      ],
+      "name": "Capsule",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l389",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.054
+        },
+        "enabled": true,
+        "id": "m387"
+      },
+      "modifiers": [
+        {
+          "type": "transform",
+          "params": {
+            "x": 0,
+            "y": -0.019999999999999962,
+            "angle": 0,
+            "sx": 1,
+            "sy": 1,
+            "px": 0,
+            "py": 0
+          },
+          "enabled": true,
+          "id": "m388"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l393",
+      "source": {
+        "type": "capsule",
+        "params": {
+          "length": 1.13,
+          "radius": 0.033,
+          "angle": 90
+        },
+        "enabled": true,
+        "id": "m390"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.009,
+            "freq": 7,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m391"
+        },
+        {
+          "type": "transform",
+          "params": {
+            "x": 0.189,
+            "y": -0.17499999999999993,
+            "angle": 0,
+            "sx": 1,
+            "sy": 1,
+            "px": 0,
+            "py": 0
+          },
+          "enabled": true,
+          "id": "m392"
+        }
+      ],
+      "name": "Capsule",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l396",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.057999999999999996
+        },
+        "enabled": true,
+        "id": "m394"
+      },
+      "modifiers": [
+        {
+          "type": "transform",
+          "params": {
+            "x": 0.189,
+            "y": -0.7399999999999999,
+            "angle": 0,
+            "sx": 1,
+            "sy": 1,
+            "px": 0,
+            "py": 0
+          },
+          "enabled": true,
+          "id": "m395"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l400",
+      "source": {
+        "type": "capsule",
+        "params": {
+          "length": 0.68,
+          "radius": 0.036000000000000004,
+          "angle": 90
+        },
+        "enabled": true,
+        "id": "m397"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.009,
+            "freq": 7,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m398"
+        },
+        {
+          "type": "transform",
+          "params": {
+            "x": 0.378,
+            "y": 0.04999999999999999,
+            "angle": 0,
+            "sx": 1,
+            "sy": 1,
+            "px": 0,
+            "py": 0
+          },
+          "enabled": true,
+          "id": "m399"
+        }
+      ],
+      "name": "Capsule",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l403",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.062
+        },
+        "enabled": true,
+        "id": "m401"
+      },
+      "modifiers": [
+        {
+          "type": "transform",
+          "params": {
+            "x": 0.378,
+            "y": -0.29000000000000004,
+            "angle": 0,
+            "sx": 1,
+            "sy": 1,
+            "px": 0,
+            "py": 0
+          },
+          "enabled": true,
+          "id": "m402"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Peinture"
+}

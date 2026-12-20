@@ -1,0 +1,81 @@
+{
+  "name": "Fine Scratches",
+  "layers": [
+    {
+      "id": "l64",
+      "source": {
+        "type": "capsule",
+        "params": {
+          "length": 0.5,
+          "radius": 0.01,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m60"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.018,
+            "freq": 6,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m61"
+        },
+        {
+          "type": "scatter",
+          "params": {
+            "count": 45,
+            "zone": "disk",
+            "radius": 0.75,
+            "sizeMin": 0.4,
+            "sizeMax": 1,
+            "angleMin": -20,
+            "angleMax": 20,
+            "intensityMin": 0.6,
+            "intensityMax": 1,
+            "mode": "uniform",
+            "localSeed": 0
+          },
+          "enabled": true,
+          "id": "m62"
+        },
+        {
+          "type": "falloff",
+          "params": {
+            "shape": "circle",
+            "inner": 0.5,
+            "outer": 0.85,
+            "x": 0,
+            "y": 0,
+            "aspect": 1
+          },
+          "enabled": true,
+          "id": "m63"
+        }
+      ],
+      "name": "Capsule",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Texture"
+}

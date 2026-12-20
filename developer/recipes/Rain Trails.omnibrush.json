@@ -1,0 +1,89 @@
+{
+  "name": "Rain Trails",
+  "layers": [
+    {
+      "id": "l316",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.045
+        },
+        "enabled": true,
+        "id": "m311"
+      },
+      "modifiers": [
+        {
+          "type": "scatter",
+          "params": {
+            "count": 158,
+            "zone": "disk",
+            "radius": 0.81,
+            "sizeMin": 0.16,
+            "sizeMax": 0.56,
+            "angleMin": -180,
+            "angleMax": 180,
+            "intensityMin": 0.6,
+            "intensityMax": 1,
+            "mode": "uniform",
+            "localSeed": 0
+          },
+          "enabled": true,
+          "id": "m312"
+        },
+        {
+          "type": "directionalBlur",
+          "params": {
+            "distance": 0.23,
+            "angle": 68
+          },
+          "enabled": true,
+          "id": "m313"
+        },
+        {
+          "type": "levels",
+          "params": {
+            "inBlack": 0,
+            "inWhite": 0.18,
+            "gamma": 1,
+            "outBlack": 0,
+            "outWhite": 1
+          },
+          "enabled": true,
+          "id": "m314"
+        },
+        {
+          "type": "falloff",
+          "params": {
+            "shape": "circle",
+            "inner": 0.56,
+            "outer": 0.98,
+            "x": 0,
+            "y": 0,
+            "aspect": 1
+          },
+          "enabled": true,
+          "id": "m315"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Texture"
+}

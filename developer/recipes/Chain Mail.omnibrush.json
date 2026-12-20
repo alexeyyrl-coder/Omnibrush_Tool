@@ -1,0 +1,63 @@
+{
+  "name": "Chain Mail",
+  "layers": [
+    {
+      "id": "l245",
+      "source": {
+        "type": "ring",
+        "params": {
+          "radius": 0.148,
+          "width": 0.031
+        },
+        "enabled": true,
+        "id": "m242"
+      },
+      "modifiers": [
+        {
+          "type": "gridArray",
+          "params": {
+            "cols": 7,
+            "rows": 7,
+            "spacingX": 0.244,
+            "spacingY": 0.244,
+            "stagger": 0.5
+          },
+          "enabled": true,
+          "id": "m243"
+        },
+        {
+          "type": "falloff",
+          "params": {
+            "shape": "circle",
+            "inner": 0.62,
+            "outer": 0.95,
+            "x": 0,
+            "y": 0,
+            "aspect": 1
+          },
+          "enabled": true,
+          "id": "m244"
+        }
+      ],
+      "name": "Anneau",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Motifs"
+}

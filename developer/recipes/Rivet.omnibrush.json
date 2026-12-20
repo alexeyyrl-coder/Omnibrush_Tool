@@ -1,0 +1,47 @@
+{
+  "name": "Rivet",
+  "layers": [
+    {
+      "id": "l88",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.32
+        },
+        "enabled": true,
+        "id": "m86"
+      },
+      "modifiers": [
+        {
+          "type": "dome",
+          "params": {
+            "width": 0.2,
+            "exponent": 0.5,
+            "threshold": 0.5
+          },
+          "enabled": true,
+          "id": "m87"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Mécanique"
+}

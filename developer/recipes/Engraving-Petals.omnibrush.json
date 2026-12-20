@@ -1,0 +1,97 @@
+{
+  "name": "Engraving · Petals",
+  "layers": [
+    {
+      "id": "l447",
+      "source": {
+        "type": "ellipse",
+        "params": {
+          "rx": 0.05,
+          "ry": 0.23
+        },
+        "enabled": true,
+        "id": "m444"
+      },
+      "modifiers": [
+        {
+          "type": "radialArray",
+          "params": {
+            "count": 14,
+            "radius": 0.46,
+            "phase": 0,
+            "arc": 360,
+            "orient": "radial"
+          },
+          "enabled": true,
+          "id": "m445"
+        },
+        {
+          "type": "bevel",
+          "params": {
+            "width": 0.036,
+            "curve": "smooth",
+            "threshold": 0.5,
+            "top": 1
+          },
+          "enabled": true,
+          "id": "m446"
+        }
+      ],
+      "name": "Ellipse",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l449",
+      "source": {
+        "type": "ring",
+        "params": {
+          "radius": 0.208,
+          "width": 0.039
+        },
+        "enabled": true,
+        "id": "m448"
+      },
+      "modifiers": [],
+      "name": "Anneau",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l451",
+      "source": {
+        "type": "star",
+        "params": {
+          "tips": 7,
+          "radius": 0.163,
+          "innerRatio": 0.54,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m450"
+      },
+      "modifiers": [],
+      "name": "Étoile",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Studio"
+}

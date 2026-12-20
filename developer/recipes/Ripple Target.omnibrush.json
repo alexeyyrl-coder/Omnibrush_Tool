@@ -1,0 +1,252 @@
+{
+  "name": "Ripple Target",
+  "layers": [
+    {
+      "id": "l271",
+      "source": {
+        "type": "ring",
+        "params": {
+          "radius": 0.08,
+          "width": 0.015
+        },
+        "enabled": true,
+        "id": "m269"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.027,
+            "freq": 3,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m270"
+        }
+      ],
+      "name": "Anneau",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l274",
+      "source": {
+        "type": "ring",
+        "params": {
+          "radius": 0.16,
+          "width": 0.024
+        },
+        "enabled": true,
+        "id": "m272"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.027,
+            "freq": 3,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m273"
+        }
+      ],
+      "name": "Anneau",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l277",
+      "source": {
+        "type": "ring",
+        "params": {
+          "radius": 0.25,
+          "width": 0.033
+        },
+        "enabled": true,
+        "id": "m275"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.027,
+            "freq": 3,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m276"
+        }
+      ],
+      "name": "Anneau",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l280",
+      "source": {
+        "type": "ring",
+        "params": {
+          "radius": 0.35,
+          "width": 0.041999999999999996
+        },
+        "enabled": true,
+        "id": "m278"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.027,
+            "freq": 3,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m279"
+        }
+      ],
+      "name": "Anneau",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l283",
+      "source": {
+        "type": "ring",
+        "params": {
+          "radius": 0.46,
+          "width": 0.051
+        },
+        "enabled": true,
+        "id": "m281"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.027,
+            "freq": 3,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m282"
+        }
+      ],
+      "name": "Anneau",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l286",
+      "source": {
+        "type": "ring",
+        "params": {
+          "radius": 0.58,
+          "width": 0.06
+        },
+        "enabled": true,
+        "id": "m284"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.027,
+            "freq": 3,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m285"
+        }
+      ],
+      "name": "Anneau",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l289",
+      "source": {
+        "type": "ring",
+        "params": {
+          "radius": 0.71,
+          "width": 0.06899999999999999
+        },
+        "enabled": true,
+        "id": "m287"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.027,
+            "freq": 3,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m288"
+        }
+      ],
+      "name": "Anneau",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l292",
+      "source": {
+        "type": "ring",
+        "params": {
+          "radius": 0.85,
+          "width": 0.078
+        },
+        "enabled": true,
+        "id": "m290"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.027,
+            "freq": 3,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m291"
+        }
+      ],
+      "name": "Anneau",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Motifs"
+}

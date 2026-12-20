@@ -1,0 +1,78 @@
+{
+  "name": "Geometric Rosette",
+  "layers": [
+    {
+      "id": "l154",
+      "source": {
+        "type": "ellipse",
+        "params": {
+          "rx": 0.2,
+          "ry": 0.075
+        },
+        "enabled": true,
+        "id": "m152"
+      },
+      "modifiers": [
+        {
+          "type": "radialArray",
+          "params": {
+            "count": 8,
+            "radius": 0.3,
+            "phase": 0,
+            "arc": 360,
+            "orient": "radial"
+          },
+          "enabled": true,
+          "id": "m153"
+        }
+      ],
+      "name": "Ellipse",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l157",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.12
+        },
+        "enabled": true,
+        "id": "m155"
+      },
+      "modifiers": [
+        {
+          "type": "bevel",
+          "params": {
+            "width": 0.06,
+            "curve": "smooth",
+            "threshold": 0.5,
+            "top": 1
+          },
+          "enabled": true,
+          "id": "m156"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Motifs"
+}

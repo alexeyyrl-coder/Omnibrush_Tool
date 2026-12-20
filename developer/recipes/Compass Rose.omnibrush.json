@@ -1,0 +1,110 @@
+{
+  "name": "Compass Rose",
+  "layers": [
+    {
+      "id": "l221",
+      "source": {
+        "type": "star",
+        "params": {
+          "tips": 8,
+          "radius": 0.58,
+          "innerRatio": 0.23,
+          "angle": 22.5
+        },
+        "enabled": true,
+        "id": "m220"
+      },
+      "modifiers": [],
+      "name": "Étoile",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l223",
+      "source": {
+        "type": "star",
+        "params": {
+          "tips": 4,
+          "radius": 0.86,
+          "innerRatio": 0.21,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m222"
+      },
+      "modifiers": [],
+      "name": "Étoile",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l225",
+      "source": {
+        "type": "star",
+        "params": {
+          "tips": 4,
+          "radius": 0.66,
+          "innerRatio": 0.15,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m224"
+      },
+      "modifiers": [],
+      "name": "Étoile",
+      "visible": true,
+      "opacity": 1,
+      "blend": "subtract"
+    },
+    {
+      "id": "l227",
+      "source": {
+        "type": "ring",
+        "params": {
+          "radius": 0.43,
+          "width": 0.025
+        },
+        "enabled": true,
+        "id": "m226"
+      },
+      "modifiers": [],
+      "name": "Anneau",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l229",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.09
+        },
+        "enabled": true,
+        "id": "m228"
+      },
+      "modifiers": [],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Motifs"
+}

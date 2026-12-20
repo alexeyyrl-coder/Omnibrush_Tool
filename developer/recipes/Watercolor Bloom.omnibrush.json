@@ -1,0 +1,159 @@
+{
+  "name": "Watercolor Bloom",
+  "layers": [
+    {
+      "id": "l351",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.59
+        },
+        "enabled": true,
+        "id": "m346"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.17,
+            "freq": 4,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m347"
+        },
+        {
+          "type": "dome",
+          "params": {
+            "width": 0.1,
+            "exponent": 0.5,
+            "threshold": 0.5
+          },
+          "enabled": true,
+          "id": "m348"
+        },
+        {
+          "type": "noiseMultiply",
+          "params": {
+            "amount": 0.52,
+            "frequency": 31,
+            "octaves": 2,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m349"
+        },
+        {
+          "type": "levels",
+          "params": {
+            "inBlack": 0.18,
+            "inWhite": 1,
+            "gamma": 1,
+            "outBlack": 0,
+            "outWhite": 1
+          },
+          "enabled": true,
+          "id": "m350"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l355",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.48
+        },
+        "enabled": true,
+        "id": "m352"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.14,
+            "freq": 4,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m353"
+        },
+        {
+          "type": "dome",
+          "params": {
+            "width": 0.26,
+            "exponent": 0.5,
+            "threshold": 0.5
+          },
+          "enabled": true,
+          "id": "m354"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 0.54,
+      "blend": "subtract"
+    },
+    {
+      "id": "l359",
+      "source": {
+        "type": "ring",
+        "params": {
+          "radius": 0.58,
+          "width": 0.018
+        },
+        "enabled": true,
+        "id": "m356"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.14,
+            "freq": 4,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m357"
+        },
+        {
+          "type": "noiseMultiply",
+          "params": {
+            "amount": 0.53,
+            "frequency": 36,
+            "octaves": 2,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m358"
+        }
+      ],
+      "name": "Anneau",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Peinture"
+}

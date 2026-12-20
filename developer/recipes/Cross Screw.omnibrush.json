@@ -1,0 +1,83 @@
+{
+  "name": "Cross Screw",
+  "layers": [
+    {
+      "id": "l81",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.55
+        },
+        "enabled": true,
+        "id": "m79"
+      },
+      "modifiers": [
+        {
+          "type": "dome",
+          "params": {
+            "width": 0.22,
+            "exponent": 0.5,
+            "threshold": 0.5
+          },
+          "enabled": true,
+          "id": "m80"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l83",
+      "source": {
+        "type": "capsule",
+        "params": {
+          "length": 0.55,
+          "radius": 0.05,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m82"
+      },
+      "modifiers": [],
+      "name": "Capsule",
+      "visible": true,
+      "opacity": 0.7,
+      "blend": "subtract"
+    },
+    {
+      "id": "l85",
+      "source": {
+        "type": "capsule",
+        "params": {
+          "length": 0.55,
+          "radius": 0.05,
+          "angle": 90
+        },
+        "enabled": true,
+        "id": "m84"
+      },
+      "modifiers": [],
+      "name": "Capsule",
+      "visible": true,
+      "opacity": 0.7,
+      "blend": "subtract"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Mécanique"
+}

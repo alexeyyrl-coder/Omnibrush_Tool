@@ -1,0 +1,60 @@
+{"i":0,"name":"Rosace solaire","group":"Motifs","n":2048,"ms":1938,"min":0,"max":1,"coverage":0.33817481994628906,"edge":0,"invalid":0,"mean":0.22899872575060853}
+{"i":1,"name":"Ink Splatter","group":"Peinture","n":2048,"ms":1405,"min":0,"max":1,"coverage":0.22578835487365723,"edge":0,"invalid":0,"mean":0.1776178991137206}
+{"i":2,"name":"Hex Bolt","group":"Mécanique","n":2048,"ms":1180,"min":0,"max":1,"coverage":0.26089000701904297,"edge":0,"invalid":0,"mean":0.16610884916551613}
+{"i":3,"name":"Halftone","group":"Motifs","n":2048,"ms":520,"min":0,"max":1,"coverage":0.33637428283691406,"edge":0,"invalid":0,"mean":0.22929799801720077}
+{"i":4,"name":"Grunge Patch","group":"Texture","n":2048,"ms":1163,"min":0,"max":1,"coverage":0.3258845806121826,"edge":0,"invalid":0,"mean":0.13527977010572997}
+{"i":5,"name":"Gear Silhouette","group":"Mécanique","n":2048,"ms":491,"min":0,"max":1,"coverage":0.18352699279785156,"edge":0,"invalid":0,"mean":0.1822649909422558}
+{"i":6,"name":"Vent Slots","group":"Mécanique","n":2048,"ms":514,"min":0,"max":1,"coverage":0.3494701385498047,"edge":0,"invalid":0,"mean":0.21430035543935372}
+{"i":7,"name":"Cloud Mass","group":"Peinture","n":2048,"ms":1303,"min":0,"max":0.9977462291717529,"coverage":0.5873434543609619,"edge":0,"invalid":0,"mean":0.15143853365649926}
+{"i":8,"name":"Fine Scratches","group":"Texture","n":2048,"ms":1022,"min":0,"max":0.9637010097503662,"coverage":0.06164288520812988,"edge":0,"invalid":0,"mean":0.03234065177844819}
+{"i":9,"name":"Double Stitch","group":"Texture","n":2048,"ms":434,"min":0,"max":1,"coverage":0.06401538848876953,"edge":0,"invalid":0,"mean":0.04353481132242887}
+{"i":10,"name":"Soft Stamp","group":"Peinture","n":2048,"ms":624,"min":0,"max":1,"coverage":0.40198707580566406,"edge":0,"invalid":0,"mean":0.2259454496686565}
+{"i":11,"name":"Hard Stamp","group":"Peinture","n":2048,"ms":340,"min":0,"max":1,"coverage":0.15452003479003906,"edge":0,"invalid":0,"mean":0.13393734526063814}
+{"i":12,"name":"Cross Screw","group":"Mécanique","n":2048,"ms":666,"min":0,"max":1,"coverage":0.2375774383544922,"edge":0,"invalid":0,"mean":0.16192915076549141}
+{"i":13,"name":"Rivet","group":"Mécanique","n":2048,"ms":362,"min":0,"max":1,"coverage":0.08043479919433594,"edge":0,"invalid":0,"mean":0.053526920926362465}
+{"i":14,"name":"Rivet Strip","group":"Mécanique","n":2048,"ms":434,"min":0,"max":1,"coverage":0.05524635314941406,"edge":0,"invalid":0,"mean":0.03382927014812154}
+{"i":15,"name":"Honeycomb Grille","group":"Mécanique","n":2048,"ms":926,"min":0,"max":1,"coverage":0.4040040969848633,"edge":0,"invalid":0,"mean":0.3422216189861282}
+{"i":16,"name":"Hatch","group":"Mécanique","n":2048,"ms":640,"min":0,"max":1,"coverage":0.3965415954589844,"edge":0,"invalid":0,"mean":0.18334256985889574}
+{"i":17,"name":"Mechanical Dial","group":"Mécanique","n":2048,"ms":439,"min":0,"max":1,"coverage":0.08223152160644531,"edge":0,"invalid":0,"mean":0.08003104578437041}
+{"i":18,"name":"Industrial Trim","group":"Mécanique","n":2048,"ms":680,"min":0,"max":1,"coverage":0.12713623046875,"edge":0,"invalid":0,"mean":0.06363402609279294}
+{"i":19,"name":"Panel Recess","group":"Mécanique","n":2048,"ms":735,"min":0,"max":1,"coverage":0.3270301818847656,"edge":0,"invalid":0,"mean":0.17473175587663273}
+{"i":20,"name":"Spray Mist","group":"Peinture","n":2048,"ms":1233,"min":0,"max":0.8793283104896545,"coverage":0.2344503402709961,"edge":0,"invalid":0,"mean":0.04469907077661591}
+{"i":21,"name":"Dust","group":"Texture","n":2048,"ms":549,"min":0,"max":0.7493602633476257,"coverage":0.13927412033081055,"edge":0,"invalid":0,"mean":0.048170684090817595}
+{"i":22,"name":"Broken Halftone","group":"Motifs","n":2048,"ms":1269,"min":0,"max":1,"coverage":0.21150493621826172,"edge":0,"invalid":0,"mean":0.2047297345391208}
+{"i":23,"name":"Dry Brush","group":"Peinture","n":2048,"ms":1690,"min":0,"max":1,"coverage":0.1406853199005127,"edge":0,"invalid":0,"mean":0.05762908883288992}
+{"i":24,"name":"Pores","group":"Texture","n":2048,"ms":661,"min":0,"max":0.9967382550239563,"coverage":0.2758345603942871,"edge":0,"invalid":0,"mean":0.12885887976190893}
+{"i":25,"name":"Geometric Rosette","group":"Motifs","n":2048,"ms":436,"min":0,"max":1,"coverage":0.10542774200439453,"edge":0,"invalid":0,"mean":0.10068877800995357}
+{"i":26,"name":"Damaged Plate","group":"Texture","n":2048,"ms":1791,"min":0,"max":0.9933829307556152,"coverage":0.19454693794250488,"edge":0,"invalid":0,"mean":0.13520031541729916}
+{"i":27,"name":"Field Oak","group":"Splines","n":2048,"ms":1128,"min":0,"max":1,"coverage":0.2391507625579834,"edge":0,"invalid":0,"mean":0.2039599075247126}
+{"i":28,"name":"Wild Grass","group":"Splines","n":2048,"ms":80,"min":0,"max":0.9857349395751953,"coverage":0.12401676177978516,"edge":0,"invalid":0,"mean":0.10344697637572284}
+{"i":29,"name":"Fern","group":"Splines","n":2048,"ms":287,"min":0,"max":1,"coverage":0.15846490859985352,"edge":0,"invalid":0,"mean":0.12746389895385463}
+{"i":30,"name":"Hazel Leaf","group":"Splines","n":2048,"ms":139,"min":0,"max":0.9999995231628418,"coverage":0.20690584182739258,"edge":0,"invalid":0,"mean":0.14917920046551814}
+{"i":31,"name":"Low Shrub","group":"Splines","n":2048,"ms":1569,"min":0,"max":0.9994645714759827,"coverage":0.22836709022521973,"edge":0,"invalid":0,"mean":0.19382169031231167}
+{"i":32,"name":"Winter Tree","group":"Splines","n":2048,"ms":144,"min":0,"max":1,"coverage":0.06105947494506836,"edge":0,"invalid":0,"mean":0.05171412502581477}
+{"i":33,"name":"Olive Sprig","group":"Splines","n":2048,"ms":109,"min":0,"max":1,"coverage":0.09277915954589844,"edge":0,"invalid":0,"mean":0.07305402428387606}
+{"i":34,"name":"Pine","group":"Splines","n":2048,"ms":1730,"min":0,"max":1,"coverage":0.18012213706970215,"edge":0,"invalid":0,"mean":0.1563110542390016}
+{"i":35,"name":"Bamboo Leaves","group":"Splines","n":2048,"ms":157,"min":0,"max":0.9415528178215027,"coverage":0.12017011642456055,"edge":0,"invalid":0,"mean":0.08027366880610032}
+{"i":36,"name":"Oak Leaf","group":"Splines","n":2048,"ms":137,"min":0,"max":0.9999996423721313,"coverage":0.15488219261169434,"edge":0,"invalid":0,"mean":0.11274684132570201}
+{"i":37,"name":"Climbing Vine","group":"Splines","n":2048,"ms":289,"min":0,"max":1,"coverage":0.09706854820251465,"edge":0,"invalid":0,"mean":0.07562192046183933}
+{"i":38,"name":"Reeds","group":"Splines","n":2048,"ms":176,"min":0,"max":0.9995008707046509,"coverage":0.07753777503967285,"edge":0,"invalid":0,"mean":0.0604792134290448}
+{"i":39,"name":"Twelve Point Socket","group":"Mécanique","n":2048,"ms":1344,"min":0,"max":1,"coverage":0.32387828826904297,"edge":0,"invalid":0,"mean":0.185858418964161}
+{"i":40,"name":"Compass Rose","group":"Motifs","n":2048,"ms":1452,"min":0,"max":1,"coverage":0.10631465911865234,"edge":0,"invalid":0,"mean":0.10407850885660466}
+{"i":41,"name":"Solar Flare","group":"Motifs","n":2048,"ms":1134,"min":0,"max":1,"coverage":0.14657211303710938,"edge":0,"invalid":0,"mean":0.12125438516601053}
+{"i":42,"name":"Pinwheel","group":"Motifs","n":2048,"ms":1007,"min":0,"max":1,"coverage":0.13408780097961426,"edge":0,"invalid":0,"mean":0.13104308961198363}
+{"i":43,"name":"Chain Mail","group":"Motifs","n":2048,"ms":571,"min":0,"max":1,"coverage":0.250607967376709,"edge":0,"invalid":0,"mean":0.17496010285626354}
+{"i":44,"name":"Diamond Tiles","group":"Motifs","n":2048,"ms":1174,"min":0,"max":1,"coverage":0.2563009262084961,"edge":0,"invalid":0,"mean":0.1877396894706111}
+{"i":45,"name":"Star Lattice","group":"Motifs","n":2048,"ms":908,"min":0,"max":1,"coverage":0.19432735443115234,"edge":0,"invalid":0,"mean":0.18630043780545763}
+{"i":46,"name":"Lace Medallion","group":"Motifs","n":2048,"ms":900,"min":0,"max":1,"coverage":0.16826438903808594,"edge":0,"invalid":0,"mean":0.15698875063212536}
+{"i":47,"name":"Ripple Target","group":"Motifs","n":2048,"ms":7685,"min":0,"max":1,"coverage":0.32927942276000977,"edge":0,"invalid":0,"mean":0.3179393479669612}
+{"i":48,"name":"Earth Fissures","group":"Texture","n":2048,"ms":2251,"min":0,"max":0.9709120392799377,"coverage":0.1457061767578125,"edge":0,"invalid":0,"mean":0.06367201171854305}
+{"i":49,"name":"Hammered Metal","group":"Texture","n":2048,"ms":1155,"min":0,"max":1,"coverage":0.6030209064483643,"edge":0,"invalid":0,"mean":0.22594906567948964}
+{"i":50,"name":"Stone Mosaic","group":"Texture","n":2048,"ms":1884,"min":0,"max":0.9920728802680969,"coverage":0.5116846561431885,"edge":0,"invalid":0,"mean":0.1961958785115644}
+{"i":51,"name":"Brushed Steel","group":"Texture","n":2048,"ms":1013,"min":0,"max":0.8854621648788452,"coverage":0.6385538578033447,"edge":0,"invalid":0,"mean":0.19514510745223812}
+{"i":52,"name":"Rain Trails","group":"Texture","n":2048,"ms":943,"min":0,"max":1,"coverage":0.2721519470214844,"edge":0,"invalid":0,"mean":0.12598859017068617}
+{"i":53,"name":"Canvas Fibres","group":"Texture","n":2048,"ms":2434,"min":0,"max":1,"coverage":0.5673716068267822,"edge":0,"invalid":0,"mean":0.15380307739357676}
+{"i":54,"name":"Bristle Swipe","group":"Peinture","n":2048,"ms":1420,"min":0,"max":1,"coverage":0.20913195610046387,"edge":0,"invalid":0,"mean":0.11798959725682229}
+{"i":55,"name":"Speed Lines","group":"Peinture","n":2048,"ms":731,"min":0,"max":1,"coverage":0.0830078125,"edge":0,"invalid":0,"mean":0.04530699396941623}
+{"i":56,"name":"Chalk Block","group":"Peinture","n":2048,"ms":1818,"min":0,"max":1,"coverage":0.15286493301391602,"edge":0,"invalid":0,"mean":0.06685900236937777}
+{"i":57,"name":"Watercolor Bloom","group":"Peinture","n":2048,"ms":4631,"min":0,"max":0.9728856086730957,"coverage":0.2686655521392822,"edge":0,"invalid":0,"mean":0.10810027059329895}
+{"i":58,"name":"Chisel Stroke","group":"Peinture","n":2048,"ms":638,"min":0,"max":1,"coverage":0.17724609375,"edge":0,"invalid":0,"mean":0.11538295836622199}
+{"i":59,"name":"Ink Drips","group":"Peinture","n":2048,"ms":6181,"min":0,"max":1,"coverage":0.13334012031555176,"edge":0,"invalid":0,"mean":0.13051316835889848}

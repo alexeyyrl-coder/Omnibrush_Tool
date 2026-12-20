@@ -1,0 +1,138 @@
+[
+  {
+    "name": "Réversibilité translation hors cadre",
+    "pass": false,
+    "ok": false,
+    "originalMax": 1,
+    "afterMax": 0,
+    "mae": 0.23765021353392513
+  },
+  {
+    "name": "Polygon angle zéro : rayon maximal sur le cadran",
+    "pass": false,
+    "ok": false,
+    "axial": 0,
+    "diagonal": 1,
+    "note": "radius convention to clarify; polygon normals currently rotated relative to star"
+  },
+  {
+    "name": "Directional blur infinitésimal neutre (diagonale)",
+    "pass": true,
+    "ok": true,
+    "mae": 7.27874958681862e-17,
+    "maxDiff": 1.6057103631211996e-14
+  },
+  {
+    "name": "Directional blur symétrie 180°",
+    "pass": true,
+    "ok": true,
+    "mae": 0
+  },
+  {
+    "name": "Voronoi seed fixe, déterminisme",
+    "pass": true,
+    "ok": true
+  },
+  {
+    "name": "Global seed noiseMultiply",
+    "pass": true,
+    "ok": true
+  },
+  {
+    "name": "Global localSeed scatter",
+    "pass": true,
+    "ok": true
+  },
+  {
+    "name": "Validation ID source absent",
+    "pass": true,
+    "ok": true
+  },
+  {
+    "name": "Validation ID source en collision",
+    "pass": true,
+    "ok": true
+  },
+  {
+    "name": "Validation profil inventé",
+    "pass": true,
+    "ok": true
+  },
+  {
+    "name": "Validation primitive params null",
+    "pass": true,
+    "ok": true,
+    "error": "Projet incompatible ou incomplet"
+  },
+  {
+    "name": "Validation clé aléatoire invalide",
+    "pass": true,
+    "ok": true
+  },
+  {
+    "name": "Bevel propagation sur bord gauche",
+    "pass": true,
+    "ok": true,
+    "left": 0.001999184023588896,
+    "next": 0.01735687255859375,
+    "note": "see side propagation and border policy"
+  },
+  {
+    "name": "Premier calque Multiply",
+    "pass": false,
+    "ok": false,
+    "note": "mathematical zero-on-black, UX warning needed"
+  },
+  {
+    "name": "Arc 0 et count>1",
+    "pass": true,
+    "ok": true,
+    "unique": 1
+  },
+  {
+    "name": "Star innerRatio=1, radius: filled center",
+    "pass": true,
+    "ok": true
+  },
+  {
+    "name": "Range input constraints finite defaults",
+    "pass": true,
+    "ok": true,
+    "count": 172
+  },
+  {
+    "name": "Leaf teeth oval",
+    "pass": true,
+    "ok": true,
+    "mae": 0.034497033346269745,
+    "conditional": false
+  },
+  {
+    "name": "Leaf teeth lance",
+    "pass": true,
+    "ok": true,
+    "mae": 0.02727579639395117,
+    "conditional": true
+  },
+  {
+    "name": "Leaf teeth lobed",
+    "pass": true,
+    "ok": true,
+    "mae": 0.026768190702568972,
+    "conditional": true
+  },
+  {
+    "name": "Leaf teeth needle",
+    "pass": true,
+    "ok": true,
+    "mae": 0.015384123664262006,
+    "conditional": true
+  },
+  {
+    "name": "Leaf Clump variations (spread=0/base=0)",
+    "pass": true,
+    "ok": true,
+    "mae": 0.014702040862175636
+  }
+]
+SWEEP 172 cases 317

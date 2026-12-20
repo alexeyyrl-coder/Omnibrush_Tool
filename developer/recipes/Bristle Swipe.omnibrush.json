@@ -1,0 +1,101 @@
+{
+  "name": "Bristle Swipe",
+  "layers": [
+    {
+      "id": "l333",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.06
+        },
+        "enabled": true,
+        "id": "m327"
+      },
+      "modifiers": [
+        {
+          "type": "scatter",
+          "params": {
+            "count": 147,
+            "zone": "disk",
+            "radius": 0.41,
+            "sizeMin": 0.09,
+            "sizeMax": 0.55,
+            "angleMin": -180,
+            "angleMax": 180,
+            "intensityMin": 0.6,
+            "intensityMax": 1,
+            "mode": "uniform",
+            "localSeed": 0
+          },
+          "enabled": true,
+          "id": "m328"
+        },
+        {
+          "type": "transform",
+          "params": {
+            "x": 0,
+            "y": 0,
+            "angle": 0,
+            "sx": 0.86,
+            "sy": 0.68,
+            "px": 0,
+            "py": 0
+          },
+          "enabled": true,
+          "id": "m329"
+        },
+        {
+          "type": "directionalBlur",
+          "params": {
+            "distance": 1.02,
+            "angle": 12
+          },
+          "enabled": true,
+          "id": "m330"
+        },
+        {
+          "type": "levels",
+          "params": {
+            "inBlack": 0.005,
+            "inWhite": 0.15,
+            "gamma": 1,
+            "outBlack": 0,
+            "outWhite": 1
+          },
+          "enabled": true,
+          "id": "m331"
+        },
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.024,
+            "freq": 6,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m332"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Peinture"
+}

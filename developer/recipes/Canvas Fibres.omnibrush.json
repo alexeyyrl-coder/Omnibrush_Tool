@@ -1,0 +1,132 @@
+{
+  "name": "Canvas Fibres",
+  "layers": [
+    {
+      "id": "l321",
+      "source": {
+        "type": "noise",
+        "params": {
+          "mode": "fBm",
+          "frequency": 85,
+          "octaves": 3,
+          "gain": 0.5,
+          "lacunarity": 2,
+          "seed": 0
+        },
+        "enabled": true,
+        "id": "m317"
+      },
+      "modifiers": [
+        {
+          "type": "directionalBlur",
+          "params": {
+            "distance": 0.14,
+            "angle": 0
+          },
+          "enabled": true,
+          "id": "m318"
+        },
+        {
+          "type": "levels",
+          "params": {
+            "inBlack": 0.46,
+            "inWhite": 0.62,
+            "gamma": 1,
+            "outBlack": 0,
+            "outWhite": 1
+          },
+          "enabled": true,
+          "id": "m319"
+        },
+        {
+          "type": "falloff",
+          "params": {
+            "shape": "circle",
+            "inner": 0.48,
+            "outer": 0.89,
+            "x": 0,
+            "y": 0,
+            "aspect": 1
+          },
+          "enabled": true,
+          "id": "m320"
+        }
+      ],
+      "name": "Bruit",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l326",
+      "source": {
+        "type": "noise",
+        "params": {
+          "mode": "fBm",
+          "frequency": 85,
+          "octaves": 3,
+          "gain": 0.5,
+          "lacunarity": 2,
+          "seed": 0
+        },
+        "enabled": true,
+        "id": "m322"
+      },
+      "modifiers": [
+        {
+          "type": "directionalBlur",
+          "params": {
+            "distance": 0.14,
+            "angle": 90
+          },
+          "enabled": true,
+          "id": "m323"
+        },
+        {
+          "type": "levels",
+          "params": {
+            "inBlack": 0.46,
+            "inWhite": 0.62,
+            "gamma": 1,
+            "outBlack": 0,
+            "outWhite": 1
+          },
+          "enabled": true,
+          "id": "m324"
+        },
+        {
+          "type": "falloff",
+          "params": {
+            "shape": "circle",
+            "inner": 0.48,
+            "outer": 0.89,
+            "x": 0,
+            "y": 0,
+            "aspect": 1
+          },
+          "enabled": true,
+          "id": "m325"
+        }
+      ],
+      "name": "Bruit",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Texture"
+}

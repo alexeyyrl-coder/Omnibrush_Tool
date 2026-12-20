@@ -1,0 +1,113 @@
+{
+  "name": "Lace Medallion",
+  "layers": [
+    {
+      "id": "l261",
+      "source": {
+        "type": "ring",
+        "params": {
+          "radius": 0.19,
+          "width": 0.023
+        },
+        "enabled": true,
+        "id": "m259"
+      },
+      "modifiers": [
+        {
+          "type": "radialArray",
+          "params": {
+            "count": 18,
+            "radius": 0.61,
+            "phase": 0,
+            "arc": 360,
+            "orient": "radial"
+          },
+          "enabled": true,
+          "id": "m260"
+        }
+      ],
+      "name": "Anneau",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l263",
+      "source": {
+        "type": "ring",
+        "params": {
+          "radius": 0.43,
+          "width": 0.026
+        },
+        "enabled": true,
+        "id": "m262"
+      },
+      "modifiers": [],
+      "name": "Anneau",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l265",
+      "source": {
+        "type": "ring",
+        "params": {
+          "radius": 0.32,
+          "width": 0.021
+        },
+        "enabled": true,
+        "id": "m264"
+      },
+      "modifiers": [],
+      "name": "Anneau",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l268",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.035
+        },
+        "enabled": true,
+        "id": "m266"
+      },
+      "modifiers": [
+        {
+          "type": "radialArray",
+          "params": {
+            "count": 24,
+            "radius": 0.365,
+            "phase": 0,
+            "arc": 360,
+            "orient": "radial"
+          },
+          "enabled": true,
+          "id": "m267"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Motifs"
+}

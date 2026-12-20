@@ -1,0 +1,72 @@
+{
+  "name": "Dry Brush",
+  "layers": [
+    {
+      "id": "l146",
+      "source": {
+        "type": "ellipse",
+        "params": {
+          "rx": 0.7,
+          "ry": 0.27
+        },
+        "enabled": true,
+        "id": "m142"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.06,
+            "freq": 6,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m143"
+        },
+        {
+          "type": "noiseMultiply",
+          "params": {
+            "amount": 0.95,
+            "frequency": 64,
+            "octaves": 2,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m144"
+        },
+        {
+          "type": "levels",
+          "params": {
+            "inBlack": 0.3,
+            "inWhite": 0.9,
+            "gamma": 1,
+            "outBlack": 0,
+            "outWhite": 1
+          },
+          "enabled": true,
+          "id": "m145"
+        }
+      ],
+      "name": "Ellipse",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Peinture"
+}

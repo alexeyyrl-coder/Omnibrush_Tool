@@ -1,0 +1,81 @@
+{
+  "name": "Fern",
+  "layers": [
+    {
+      "id": "l176",
+      "source": {
+        "type": "spline",
+        "params": {
+          "thickness": 0.021,
+          "taper": 0.96,
+          "x0": -0.47,
+          "y0": -0.81,
+          "x1": -0.25,
+          "y1": 0.25,
+          "x2": 0.03,
+          "y2": 0.6,
+          "x3": 0.49,
+          "y3": 0.55
+        },
+        "enabled": true,
+        "id": "m173"
+      },
+      "modifiers": [
+        {
+          "type": "branch",
+          "params": {
+            "branches": 16,
+            "start": 0.16,
+            "end": 0.94,
+            "reach": 0.29,
+            "angle": 64,
+            "bend": 0,
+            "variation": 0.13,
+            "shrink": 0.61,
+            "paired": true,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m174"
+        },
+        {
+          "type": "foliage",
+          "params": {
+            "density": 16,
+            "start": 0.02,
+            "end": 0.98,
+            "leafSize": 0.07,
+            "breadth": 0.59,
+            "angle": 52,
+            "profile": "lance",
+            "variation": 0.28,
+            "shade": 0.38,
+            "paired": true,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m175"
+        }
+      ],
+      "name": "Tige Bézier",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Splines"
+}

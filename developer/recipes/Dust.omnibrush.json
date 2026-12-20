@@ -1,0 +1,68 @@
+{
+  "name": "Dust",
+  "layers": [
+    {
+      "id": "l135",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.045
+        },
+        "enabled": true,
+        "id": "m132"
+      },
+      "modifiers": [
+        {
+          "type": "scatter",
+          "params": {
+            "count": 320,
+            "zone": "disk",
+            "radius": 0.8,
+            "sizeMin": 0.12,
+            "sizeMax": 0.9,
+            "angleMin": -180,
+            "angleMax": 180,
+            "intensityMin": 0.2,
+            "intensityMax": 0.75,
+            "mode": "uniform",
+            "localSeed": 0
+          },
+          "enabled": true,
+          "id": "m133"
+        },
+        {
+          "type": "falloff",
+          "params": {
+            "shape": "circle",
+            "inner": 0.5,
+            "outer": 0.85,
+            "x": 0,
+            "y": 0,
+            "aspect": 1
+          },
+          "enabled": true,
+          "id": "m134"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Texture"
+}

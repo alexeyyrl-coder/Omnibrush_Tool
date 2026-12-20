@@ -1,0 +1,94 @@
+{
+  "name": "Honeycomb Grille",
+  "layers": [
+    {
+      "id": "l95",
+      "source": {
+        "type": "roundedRect",
+        "params": {
+          "width": 1.6,
+          "height": 1.4,
+          "round": 0.08
+        },
+        "enabled": true,
+        "id": "m93"
+      },
+      "modifiers": [
+        {
+          "type": "bevel",
+          "params": {
+            "width": 0.06,
+            "curve": "smooth",
+            "threshold": 0.5,
+            "top": 1
+          },
+          "enabled": true,
+          "id": "m94"
+        }
+      ],
+      "name": "Rectangle",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l99",
+      "source": {
+        "type": "polygon",
+        "params": {
+          "sides": 6,
+          "radius": 0.09,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m96"
+      },
+      "modifiers": [
+        {
+          "type": "gridArray",
+          "params": {
+            "cols": 6,
+            "rows": 6,
+            "spacingX": 0.21,
+            "spacingY": 0.21,
+            "stagger": 0.5
+          },
+          "enabled": true,
+          "id": "m97"
+        },
+        {
+          "type": "falloff",
+          "params": {
+            "shape": "circle",
+            "inner": 0.65,
+            "outer": 0.8,
+            "x": 0,
+            "y": 0,
+            "aspect": 1
+          },
+          "enabled": true,
+          "id": "m98"
+        }
+      ],
+      "name": "Polygone",
+      "visible": true,
+      "opacity": 1,
+      "blend": "subtract"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Mécanique"
+}

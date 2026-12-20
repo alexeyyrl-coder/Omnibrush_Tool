@@ -1,0 +1,97 @@
+{
+  "name": "Ink Splatter",
+  "layers": [
+    {
+      "id": "l20",
+      "source": {
+        "type": "ellipse",
+        "params": {
+          "rx": 0.46,
+          "ry": 0.32
+        },
+        "enabled": true,
+        "id": "m18"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.13,
+            "freq": 7,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m19"
+        }
+      ],
+      "name": "Ellipse",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l24",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.2
+        },
+        "enabled": true,
+        "id": "m21"
+      },
+      "modifiers": [
+        {
+          "type": "scatter",
+          "params": {
+            "count": 65,
+            "zone": "disk",
+            "radius": 0.78,
+            "sizeMin": 0.06,
+            "sizeMax": 0.45,
+            "angleMin": -180,
+            "angleMax": 180,
+            "intensityMin": 0.6,
+            "intensityMax": 1,
+            "mode": "uniform",
+            "localSeed": 0
+          },
+          "enabled": true,
+          "id": "m22"
+        },
+        {
+          "type": "falloff",
+          "params": {
+            "shape": "circle",
+            "inner": 0.5,
+            "outer": 0.94,
+            "x": 0,
+            "y": 0,
+            "aspect": 1
+          },
+          "enabled": true,
+          "id": "m23"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Peinture"
+}

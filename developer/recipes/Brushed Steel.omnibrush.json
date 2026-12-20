@@ -1,0 +1,76 @@
+{
+  "name": "Brushed Steel",
+  "layers": [
+    {
+      "id": "l310",
+      "source": {
+        "type": "noise",
+        "params": {
+          "mode": "fBm",
+          "frequency": 117,
+          "octaves": 3,
+          "gain": 0.5,
+          "lacunarity": 2,
+          "seed": 0
+        },
+        "enabled": true,
+        "id": "m306"
+      },
+      "modifiers": [
+        {
+          "type": "directionalBlur",
+          "params": {
+            "distance": 0.34,
+            "angle": 0
+          },
+          "enabled": true,
+          "id": "m307"
+        },
+        {
+          "type": "levels",
+          "params": {
+            "inBlack": 0.39,
+            "inWhite": 0.61,
+            "gamma": 1,
+            "outBlack": 0,
+            "outWhite": 1
+          },
+          "enabled": true,
+          "id": "m308"
+        },
+        {
+          "type": "falloff",
+          "params": {
+            "shape": "circle",
+            "inner": 0.46,
+            "outer": 0.93,
+            "x": 0,
+            "y": 0,
+            "aspect": 1
+          },
+          "enabled": true,
+          "id": "m309"
+        }
+      ],
+      "name": "Bruit",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Texture"
+}

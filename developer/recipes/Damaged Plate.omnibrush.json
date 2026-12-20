@@ -1,0 +1,80 @@
+{
+  "name": "Damaged Plate",
+  "layers": [
+    {
+      "id": "l163",
+      "source": {
+        "type": "polygon",
+        "params": {
+          "sides": 5,
+          "radius": 0.6,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m158"
+      },
+      "modifiers": [
+        {
+          "type": "bevel",
+          "params": {
+            "width": 0.09,
+            "curve": "smooth",
+            "threshold": 0.5,
+            "top": 1
+          },
+          "enabled": true,
+          "id": "m159"
+        },
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.055,
+            "freq": 6,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m160"
+        },
+        {
+          "type": "erode",
+          "params": {
+            "radius": 0.01
+          },
+          "enabled": true,
+          "id": "m161"
+        },
+        {
+          "type": "noiseMultiply",
+          "params": {
+            "amount": 0.33,
+            "frequency": 48,
+            "octaves": 2,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m162"
+        }
+      ],
+      "name": "Polygone",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Texture"
+}

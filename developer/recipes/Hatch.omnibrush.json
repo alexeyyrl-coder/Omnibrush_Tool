@@ -1,0 +1,96 @@
+{
+  "name": "Hatch",
+  "layers": [
+    {
+      "id": "l102",
+      "source": {
+        "type": "roundedRect",
+        "params": {
+          "width": 1.4,
+          "height": 1.15,
+          "round": 0.08
+        },
+        "enabled": true,
+        "id": "m100"
+      },
+      "modifiers": [
+        {
+          "type": "bevel",
+          "params": {
+            "width": 0.06,
+            "curve": "smooth",
+            "threshold": 0.5,
+            "top": 1
+          },
+          "enabled": true,
+          "id": "m101"
+        }
+      ],
+      "name": "Rectangle",
+      "visible": true,
+      "opacity": 0.4,
+      "blend": "max"
+    },
+    {
+      "id": "l104",
+      "source": {
+        "type": "ring",
+        "params": {
+          "radius": 0.36,
+          "width": 0.07
+        },
+        "enabled": true,
+        "id": "m103"
+      },
+      "modifiers": [],
+      "name": "Anneau",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l107",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.07
+        },
+        "enabled": true,
+        "id": "m105"
+      },
+      "modifiers": [
+        {
+          "type": "radialArray",
+          "params": {
+            "count": 6,
+            "radius": 0.52,
+            "phase": 0,
+            "arc": 360,
+            "orient": "radial"
+          },
+          "enabled": true,
+          "id": "m106"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Mécanique"
+}

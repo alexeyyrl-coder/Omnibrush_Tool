@@ -1,0 +1,83 @@
+{
+  "name": "Gear Silhouette",
+  "layers": [
+    {
+      "id": "l43",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.45
+        },
+        "enabled": true,
+        "id": "m42"
+      },
+      "modifiers": [],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l46",
+      "source": {
+        "type": "roundedRect",
+        "params": {
+          "width": 0.2,
+          "height": 0.13,
+          "round": 0.012
+        },
+        "enabled": true,
+        "id": "m44"
+      },
+      "modifiers": [
+        {
+          "type": "radialArray",
+          "params": {
+            "count": 12,
+            "radius": 0.46,
+            "phase": 0,
+            "arc": 360,
+            "orient": "radial"
+          },
+          "enabled": true,
+          "id": "m45"
+        }
+      ],
+      "name": "Rectangle",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l48",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.16
+        },
+        "enabled": true,
+        "id": "m47"
+      },
+      "modifiers": [],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "subtract"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Mécanique"
+}

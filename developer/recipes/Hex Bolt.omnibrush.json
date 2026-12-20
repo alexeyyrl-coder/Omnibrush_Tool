@@ -1,0 +1,96 @@
+{
+  "name": "Hex Bolt",
+  "layers": [
+    {
+      "id": "l27",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.58
+        },
+        "enabled": true,
+        "id": "m25"
+      },
+      "modifiers": [
+        {
+          "type": "bevel",
+          "params": {
+            "width": 0.07,
+            "curve": "smooth",
+            "threshold": 0.5,
+            "top": 1
+          },
+          "enabled": true,
+          "id": "m26"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 0.55,
+      "blend": "max"
+    },
+    {
+      "id": "l30",
+      "source": {
+        "type": "polygon",
+        "params": {
+          "sides": 6,
+          "radius": 0.42,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m28"
+      },
+      "modifiers": [
+        {
+          "type": "bevel",
+          "params": {
+            "width": 0.045,
+            "curve": "smooth",
+            "threshold": 0.5,
+            "top": 1
+          },
+          "enabled": true,
+          "id": "m29"
+        }
+      ],
+      "name": "Polygone",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l32",
+      "source": {
+        "type": "capsule",
+        "params": {
+          "length": 0.39,
+          "radius": 0.045,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m31"
+      },
+      "modifiers": [],
+      "name": "Capsule",
+      "visible": true,
+      "opacity": 0.55,
+      "blend": "subtract"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Mécanique"
+}

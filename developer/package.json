@@ -1,0 +1,1 @@
+{"name":"omnibrush","version":"0.5.0-a","private":true,"scripts":{"test":"node test.cjs","build":"node build.cjs","local":"python3 -m http.server 6789 -d dist"}}

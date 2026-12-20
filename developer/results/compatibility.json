@@ -1,0 +1,362 @@
+[
+  {
+    "name": "Rosace solaire",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Ink Splatter",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Hex Bolt",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Halftone",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Grunge Patch",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Gear Silhouette",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Vent Slots",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Cloud Mass",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Fine Scratches",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Double Stitch",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Soft Stamp",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Hard Stamp",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Cross Screw",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Rivet",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Rivet Strip",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Honeycomb Grille",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Hatch",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Mechanical Dial",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Industrial Trim",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Panel Recess",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Spray Mist",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Dust",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Broken Halftone",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Dry Brush",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Pores",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Geometric Rosette",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Damaged Plate",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Field Oak",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Wild Grass",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Fern",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Hazel Leaf",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Low Shrub",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Winter Tree",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Olive Sprig",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Pine",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Bamboo Leaves",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Oak Leaf",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Climbing Vine",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Reeds",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": true
+  },
+  {
+    "name": "Twelve Point Socket",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": null
+  },
+  {
+    "name": "Compass Rose",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": null
+  },
+  {
+    "name": "Solar Flare",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": null
+  },
+  {
+    "name": "Pinwheel",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": null
+  },
+  {
+    "name": "Chain Mail",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": null
+  },
+  {
+    "name": "Diamond Tiles",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": null
+  },
+  {
+    "name": "Star Lattice",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": null
+  },
+  {
+    "name": "Lace Medallion",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": null
+  },
+  {
+    "name": "Ripple Target",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": null
+  },
+  {
+    "name": "Earth Fissures",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": null
+  },
+  {
+    "name": "Hammered Metal",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": null
+  },
+  {
+    "name": "Stone Mosaic",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": null
+  },
+  {
+    "name": "Brushed Steel",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": null
+  },
+  {
+    "name": "Rain Trails",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": null
+  },
+  {
+    "name": "Canvas Fibres",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": null
+  },
+  {
+    "name": "Bristle Swipe",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": null
+  },
+  {
+    "name": "Speed Lines",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": null
+  },
+  {
+    "name": "Chalk Block",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": null
+  },
+  {
+    "name": "Watercolor Bloom",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": null
+  },
+  {
+    "name": "Chisel Stroke",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": null
+  },
+  {
+    "name": "Ink Drips",
+    "recipeMatch": true,
+    "freshMatch": true,
+    "sameOld": null
+  }
+]

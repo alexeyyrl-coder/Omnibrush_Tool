@@ -1,0 +1,65 @@
+{
+  "name": "Pinwheel",
+  "layers": [
+    {
+      "id": "l239",
+      "source": {
+        "type": "star",
+        "params": {
+          "tips": 9,
+          "radius": 0.83,
+          "innerRatio": 0.26,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m237"
+      },
+      "modifiers": [
+        {
+          "type": "twist",
+          "params": {
+            "angle": 159,
+            "radius": 0.95
+          },
+          "enabled": true,
+          "id": "m238"
+        }
+      ],
+      "name": "Étoile",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l241",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.093
+        },
+        "enabled": true,
+        "id": "m240"
+      },
+      "modifiers": [],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "subtract"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Motifs"
+}

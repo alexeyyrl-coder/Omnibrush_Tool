@@ -1,0 +1,58 @@
+{
+  "name": "Wild Grass",
+  "layers": [
+    {
+      "id": "l172",
+      "source": {
+        "type": "blade",
+        "params": {
+          "thickness": 0.022,
+          "taper": 1,
+          "x0": 0,
+          "y0": -0.58,
+          "x1": 0.04,
+          "y1": 0.25,
+          "x2": 0.16,
+          "y2": 0.54,
+          "x3": 0.35,
+          "y3": 0.68
+        },
+        "enabled": true,
+        "id": "m170"
+      },
+      "modifiers": [
+        {
+          "type": "clump",
+          "params": {
+            "shoots": 44,
+            "spread": 36,
+            "base": 0.52,
+            "variation": 0.62,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m171"
+        }
+      ],
+      "name": "Brin d’herbe",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Splines"
+}

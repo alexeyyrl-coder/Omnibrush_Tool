@@ -1,0 +1,115 @@
+{
+  "name": "Field Oak",
+  "layers": [
+    {
+      "id": "l169",
+      "source": {
+        "type": "spline",
+        "params": {
+          "thickness": 0.049,
+          "taper": 0.96,
+          "x0": -0.04,
+          "y0": -0.85,
+          "x1": -0.09,
+          "y1": -0.19,
+          "x2": 0.12,
+          "y2": 0.1,
+          "x3": 0.04,
+          "y3": 0.69
+        },
+        "enabled": true,
+        "id": "m164"
+      },
+      "modifiers": [
+        {
+          "type": "branch",
+          "params": {
+            "branches": 17,
+            "start": 0.32,
+            "end": 0.94,
+            "reach": 0.72,
+            "angle": 71,
+            "bend": 0.42,
+            "variation": 0.32,
+            "shrink": 0.61,
+            "paired": false,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m165"
+        },
+        {
+          "type": "branch",
+          "params": {
+            "branches": 8,
+            "start": 0.19,
+            "end": 0.94,
+            "reach": 0.54,
+            "angle": 53,
+            "bend": 0.28,
+            "variation": 0.32,
+            "shrink": 0.61,
+            "paired": false,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m166"
+        },
+        {
+          "type": "branch",
+          "params": {
+            "branches": 5,
+            "start": 0.28,
+            "end": 0.94,
+            "reach": 0.61,
+            "angle": 56,
+            "bend": 0.28,
+            "variation": 0.32,
+            "shrink": 0.61,
+            "paired": false,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m167"
+        },
+        {
+          "type": "foliage",
+          "params": {
+            "density": 8,
+            "start": 0.18,
+            "end": 0.98,
+            "leafSize": 0.069,
+            "breadth": 0.69,
+            "angle": 48,
+            "profile": "oval",
+            "variation": 0.58,
+            "shade": 0.52,
+            "paired": false,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m168"
+        }
+      ],
+      "name": "Tige Bézier",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Splines"
+}

@@ -1,0 +1,76 @@
+{
+  "name": "Earth Fissures",
+  "layers": [
+    {
+      "id": "l297",
+      "source": {
+        "type": "voronoi",
+        "params": {
+          "pattern": "edges",
+          "frequency": 9,
+          "jitter": 0.95,
+          "seam": 0.086,
+          "seed": 0
+        },
+        "enabled": true,
+        "id": "m293"
+      },
+      "modifiers": [
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.045,
+            "freq": 14,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m294"
+        },
+        {
+          "type": "noiseMultiply",
+          "params": {
+            "amount": 0.43,
+            "frequency": 45,
+            "octaves": 2,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m295"
+        },
+        {
+          "type": "falloff",
+          "params": {
+            "shape": "circle",
+            "inner": 0.49,
+            "outer": 0.94,
+            "x": 0,
+            "y": 0,
+            "aspect": 1
+          },
+          "enabled": true,
+          "id": "m296"
+        }
+      ],
+      "name": "Voronoï",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Texture"
+}

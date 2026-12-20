@@ -1,0 +1,84 @@
+{
+  "name": "Scales · Raised",
+  "layers": [
+    {
+      "id": "l431",
+      "source": {
+        "type": "ellipse",
+        "params": {
+          "rx": 0.107,
+          "ry": 0.124
+        },
+        "enabled": true,
+        "id": "m426"
+      },
+      "modifiers": [
+        {
+          "type": "dome",
+          "params": {
+            "width": 0.108,
+            "exponent": 0.5,
+            "threshold": 0.5
+          },
+          "enabled": true,
+          "id": "m427"
+        },
+        {
+          "type": "gridArray",
+          "params": {
+            "cols": 7,
+            "rows": 7,
+            "spacingX": 0.207,
+            "spacingY": 0.207,
+            "stagger": 0.5
+          },
+          "enabled": true,
+          "id": "m428"
+        },
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.017,
+            "freq": 8,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m429"
+        },
+        {
+          "type": "falloff",
+          "params": {
+            "shape": "circle",
+            "inner": 0.48,
+            "outer": 0.91,
+            "x": 0,
+            "y": 0,
+            "aspect": 1
+          },
+          "enabled": true,
+          "id": "m430"
+        }
+      ],
+      "name": "Ellipse",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Studio"
+}

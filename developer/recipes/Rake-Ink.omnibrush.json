@@ -1,0 +1,85 @@
+{
+  "name": "Rake · Ink",
+  "layers": [
+    {
+      "id": "l409",
+      "source": {
+        "type": "capsule",
+        "params": {
+          "length": 1.11,
+          "radius": 0.013,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m404"
+      },
+      "modifiers": [
+        {
+          "type": "linearArray",
+          "params": {
+            "count": 11,
+            "dx": 0,
+            "dy": 0.047,
+            "centred": true
+          },
+          "enabled": true,
+          "id": "m405"
+        },
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.022,
+            "freq": 6,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m406"
+        },
+        {
+          "type": "noiseMultiply",
+          "params": {
+            "amount": 0.43,
+            "frequency": 67,
+            "octaves": 2,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m407"
+        },
+        {
+          "type": "falloff",
+          "params": {
+            "shape": "circle",
+            "inner": 0.39,
+            "outer": 0.79,
+            "x": 0,
+            "y": 0,
+            "aspect": 1
+          },
+          "enabled": true,
+          "id": "m408"
+        }
+      ],
+      "name": "Capsule",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Studio"
+}

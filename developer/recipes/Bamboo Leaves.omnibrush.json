@@ -1,0 +1,60 @@
+{
+  "name": "Bamboo Leaves",
+  "layers": [
+    {
+      "id": "l199",
+      "source": {
+        "type": "leaf",
+        "params": {
+          "breadth": 0.115,
+          "profile": "lance",
+          "teeth": 0,
+          "veins": 0.62,
+          "x0": 0,
+          "y0": -0.54,
+          "x1": 0,
+          "y1": -0.16,
+          "x2": 0.15,
+          "y2": 0.32,
+          "x3": 0.19,
+          "y3": 0.49
+        },
+        "enabled": true,
+        "id": "m197"
+      },
+      "modifiers": [
+        {
+          "type": "clump",
+          "params": {
+            "shoots": 5,
+            "spread": 51,
+            "base": 0.04,
+            "variation": 0.31,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m198"
+        }
+      ],
+      "name": "Feuille",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Splines"
+}

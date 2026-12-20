@@ -1,0 +1,90 @@
+{
+  "name": "Bark · Cut",
+  "layers": [
+    {
+      "id": "l443",
+      "source": {
+        "type": "voronoi",
+        "params": {
+          "pattern": "edges",
+          "frequency": 17,
+          "jitter": 0.95,
+          "seam": 0.12,
+          "seed": 0
+        },
+        "enabled": true,
+        "id": "m438"
+      },
+      "modifiers": [
+        {
+          "type": "transform",
+          "params": {
+            "x": 0,
+            "y": 0,
+            "angle": 0,
+            "sx": 0.52,
+            "sy": 1.98,
+            "px": 0,
+            "py": 0
+          },
+          "enabled": true,
+          "id": "m439"
+        },
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.039,
+            "freq": 6,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m440"
+        },
+        {
+          "type": "noiseMultiply",
+          "params": {
+            "amount": 0.54,
+            "frequency": 47,
+            "octaves": 2,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m441"
+        },
+        {
+          "type": "falloff",
+          "params": {
+            "shape": "circle",
+            "inner": 0.48,
+            "outer": 0.91,
+            "x": 0,
+            "y": 0,
+            "aspect": 1
+          },
+          "enabled": true,
+          "id": "m442"
+        }
+      ],
+      "name": "Voronoï",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Studio"
+}

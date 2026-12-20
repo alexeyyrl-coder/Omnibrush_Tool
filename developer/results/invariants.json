@@ -1,0 +1,2239 @@
+[
+  {
+    "name": "Rosace solaire",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 0,
+        "modifier": "dome",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 1,
+        "modifier": "radialArray",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 2,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 2,
+        "mi": 0,
+        "modifier": "bevel",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 3,
+        "pass": true
+      },
+      {
+        "type": "hide",
+        "li": 4,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 4,
+        "mi": 0,
+        "modifier": "dome",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 5,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 5,
+        "mi": 0,
+        "modifier": "radialArray",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Ink Splatter",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 0,
+        "modifier": "scatter",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 1,
+        "modifier": "falloff",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Hex Bolt",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "bevel",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 0,
+        "modifier": "bevel",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 2,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "Halftone",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "gridArray",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "falloff",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Grunge Patch",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "levels",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "threshold",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "falloff",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Gear Silhouette",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 0,
+        "modifier": "radialArray",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 2,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "Vent Slots",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "bevel",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 0,
+        "modifier": "linearArray",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Cloud Mass",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "levels",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "blur",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "falloff",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Fine Scratches",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "scatter",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "falloff",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Double Stitch",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "linearArray",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "transform",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "mirror",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "Soft Stamp",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "dome",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "blur",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Hard Stamp",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "bevel",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Cross Screw",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "dome",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "hide",
+        "li": 2,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "Rivet",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "dome",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Rivet Strip",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "dome",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "linearArray",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Honeycomb Grille",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "bevel",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 0,
+        "modifier": "gridArray",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 1,
+        "modifier": "falloff",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Hatch",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "bevel",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "hide",
+        "li": 2,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 2,
+        "mi": 0,
+        "modifier": "radialArray",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Mechanical Dial",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 0,
+        "modifier": "radialArray",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 2,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "Industrial Trim",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "bevel",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 0,
+        "modifier": "linearArray",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Panel Recess",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "bevel",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 0,
+        "modifier": "bevel",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Spray Mist",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "dome",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "scatter",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "falloff",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Dust",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "scatter",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "falloff",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Broken Halftone",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "gridArray",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "falloff",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "noiseMultiply",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 3,
+        "modifier": "threshold",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Dry Brush",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "noiseMultiply",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "levels",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Pores",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "dome",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "scatter",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "falloff",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Geometric Rosette",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "radialArray",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 0,
+        "modifier": "bevel",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Damaged Plate",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "bevel",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "erode",
+        "pass": true,
+        "changes": false
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 3,
+        "modifier": "noiseMultiply",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Field Oak",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "branch",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "branch",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "branch",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 3,
+        "modifier": "foliage",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Wild Grass",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "clump",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Fern",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "branch",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "foliage",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Hazel Leaf",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "Low Shrub",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "clump",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "branch",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "foliage",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Winter Tree",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "branch",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "branch",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "branch",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Olive Sprig",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "foliage",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Pine",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "branch",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "branch",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "foliage",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Bamboo Leaves",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "clump",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Oak Leaf",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "Climbing Vine",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "foliage",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Reeds",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "clump",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "foliage",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Twelve Point Socket",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "bevel",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 0,
+        "modifier": "dome",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 2,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 2,
+        "mi": 0,
+        "modifier": "bevel",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 3,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "Compass Rose",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "hide",
+        "li": 2,
+        "pass": true
+      },
+      {
+        "type": "hide",
+        "li": 3,
+        "pass": true
+      },
+      {
+        "type": "hide",
+        "li": 4,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "Solar Flare",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "falloff",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "hide",
+        "li": 2,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "Pinwheel",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "twist",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "name": "Chain Mail",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "gridArray",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "falloff",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Diamond Tiles",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "gridArray",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "falloff",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 0,
+        "modifier": "gridArray",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Star Lattice",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "gridArray",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 0,
+        "modifier": "gridArray",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Lace Medallion",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "radialArray",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "hide",
+        "li": 2,
+        "pass": true
+      },
+      {
+        "type": "hide",
+        "li": 3,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 3,
+        "mi": 0,
+        "modifier": "radialArray",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Ripple Target",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 2,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 2,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 3,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 3,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 4,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 4,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 5,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 5,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 6,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 6,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 7,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 7,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Earth Fissures",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "noiseMultiply",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "falloff",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Hammered Metal",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "levels",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "falloff",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Stone Mosaic",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "falloff",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Brushed Steel",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "directionalBlur",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "levels",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "falloff",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Rain Trails",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "scatter",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "directionalBlur",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "levels",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 3,
+        "modifier": "falloff",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Canvas Fibres",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "directionalBlur",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "levels",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "falloff",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 0,
+        "modifier": "directionalBlur",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 1,
+        "modifier": "levels",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 2,
+        "modifier": "falloff",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Bristle Swipe",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "scatter",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "transform",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "directionalBlur",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 3,
+        "modifier": "levels",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 4,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Speed Lines",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "scatter",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "directionalBlur",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "transform",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 3,
+        "modifier": "levels",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Chalk Block",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "noiseMultiply",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "levels",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 3,
+        "modifier": "transform",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Watercolor Bloom",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "dome",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "noiseMultiply",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 3,
+        "modifier": "levels",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 1,
+        "modifier": "dome",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 2,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 2,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 2,
+        "mi": 1,
+        "modifier": "noiseMultiply",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Chisel Stroke",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "transform",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "directionalBlur",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 2,
+        "modifier": "levels",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  },
+  {
+    "name": "Ink Drips",
+    "tests": [
+      {
+        "type": "hide",
+        "li": 0,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 0,
+        "mi": 1,
+        "modifier": "transform",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 1,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 1,
+        "mi": 1,
+        "modifier": "transform",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 2,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 2,
+        "mi": 0,
+        "modifier": "transform",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 3,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 3,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 3,
+        "mi": 1,
+        "modifier": "transform",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 4,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 4,
+        "mi": 0,
+        "modifier": "transform",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 5,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 5,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 5,
+        "mi": 1,
+        "modifier": "transform",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 6,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 6,
+        "mi": 0,
+        "modifier": "transform",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 7,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 7,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 7,
+        "mi": 1,
+        "modifier": "transform",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 8,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 8,
+        "mi": 0,
+        "modifier": "transform",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 9,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 9,
+        "mi": 0,
+        "modifier": "noiseWarp",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "bypass",
+        "li": 9,
+        "mi": 1,
+        "modifier": "transform",
+        "pass": true,
+        "changes": true
+      },
+      {
+        "type": "hide",
+        "li": 10,
+        "pass": true
+      },
+      {
+        "type": "bypass",
+        "li": 10,
+        "mi": 0,
+        "modifier": "transform",
+        "pass": true,
+        "changes": true
+      }
+    ]
+  }
+]

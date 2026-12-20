@@ -1,0 +1,55 @@
+{
+  "name": "Soft Stamp",
+  "layers": [
+    {
+      "id": "l75",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.68
+        },
+        "enabled": true,
+        "id": "m72"
+      },
+      "modifiers": [
+        {
+          "type": "dome",
+          "params": {
+            "width": 0.5,
+            "exponent": 0.5,
+            "threshold": 0.5
+          },
+          "enabled": true,
+          "id": "m73"
+        },
+        {
+          "type": "blur",
+          "params": {
+            "sigma": 0.02
+          },
+          "enabled": true,
+          "id": "m74"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Peinture"
+}

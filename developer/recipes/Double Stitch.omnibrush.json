@@ -1,0 +1,93 @@
+{
+  "name": "Double Stitch",
+  "layers": [
+    {
+      "id": "l69",
+      "source": {
+        "type": "capsule",
+        "params": {
+          "length": 0.12,
+          "radius": 0.025,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m65"
+      },
+      "modifiers": [
+        {
+          "type": "linearArray",
+          "params": {
+            "count": 10,
+            "dx": 0.14,
+            "dy": 0,
+            "centred": true
+          },
+          "enabled": true,
+          "id": "m66"
+        },
+        {
+          "type": "transform",
+          "params": {
+            "x": 0,
+            "y": 0.15,
+            "angle": 0,
+            "sx": 1,
+            "sy": 1,
+            "px": 0,
+            "py": 0
+          },
+          "enabled": true,
+          "id": "m67"
+        },
+        {
+          "type": "mirror",
+          "params": {
+            "axis": "Y",
+            "px": 0,
+            "py": 0,
+            "keepOriginal": true
+          },
+          "enabled": true,
+          "id": "m68"
+        }
+      ],
+      "name": "Capsule",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l71",
+      "source": {
+        "type": "capsule",
+        "params": {
+          "length": 1.3,
+          "radius": 0.04,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m70"
+      },
+      "modifiers": [],
+      "name": "Capsule",
+      "visible": true,
+      "opacity": 0.3,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Texture"
+}

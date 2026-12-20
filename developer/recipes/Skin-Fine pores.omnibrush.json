@@ -1,0 +1,89 @@
+{
+  "name": "Skin · Fine pores",
+  "layers": [
+    {
+      "id": "l415",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.055
+        },
+        "enabled": true,
+        "id": "m410"
+      },
+      "modifiers": [
+        {
+          "type": "dome",
+          "params": {
+            "width": 0.05,
+            "exponent": 0.5,
+            "threshold": 0.5
+          },
+          "enabled": true,
+          "id": "m411"
+        },
+        {
+          "type": "scatter",
+          "params": {
+            "count": 320,
+            "zone": "disk",
+            "radius": 0.79,
+            "sizeMin": 0.15,
+            "sizeMax": 0.54,
+            "angleMin": -180,
+            "angleMax": 180,
+            "intensityMin": 0.6,
+            "intensityMax": 1,
+            "mode": "uniform",
+            "localSeed": 0
+          },
+          "enabled": true,
+          "id": "m412"
+        },
+        {
+          "type": "noiseWarp",
+          "params": {
+            "strength": 0.014,
+            "freq": 21,
+            "octaves": 3,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m413"
+        },
+        {
+          "type": "falloff",
+          "params": {
+            "shape": "circle",
+            "inner": 0.51,
+            "outer": 0.89,
+            "x": 0,
+            "y": 0,
+            "aspect": 1
+          },
+          "enabled": true,
+          "id": "m414"
+        }
+      ],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Studio"
+}

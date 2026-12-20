@@ -1,0 +1,61 @@
+<!doctype html><meta charset=utf-8><title>Omnibrush • Regression</title><style>body{background:#12141a;color:#76edcf;font:15px monospace}iframe{width:1366px;height:768px;border:0}</style>
+<pre id="result">Testing…</pre><iframe src="../Omnibrush.html"></iframe>
+<script>
+const frame=document.querySelector('iframe'),log=x=>result.textContent+='\n'+x
+frame.onload=async()=>{
+let w=frame.contentWindow,d=frame.contentDocument
+w.addEventListener('error',e=>log('ERROR '+e.message))
+let $=q=>d.querySelector(q),all=q=>[...d.querySelectorAll(q)],check=(v,t)=>{if(!v)throw Error(t);log('OK '+t)}
+const click=q=>$(q).click(),names=()=>all('.layer .truncate').map(x=>x.textContent).join('/'),pause=n=>new Promise(r=>setTimeout(r,n))
+try{
+await pause(600)
+if($('dialog').open)throw Error('Use an isolated test profile without a draft')
+check(all('#gallery button').length===68,'68 presets')
+click('#gallery button:nth-child(3)');click('.tabs button:nth-child(2)')
+check(all('.layer').length===3,'Hex Bolt • '+names())
+let original=names()
+click('.layer .more')
+check(!$('#modal').open&&$('.contextList button').disabled,'anchored menu, upper boundary')
+$('.contextList button:enabled').dispatchEvent(new w.KeyboardEvent('keydown',{key:'Escape',bubbles:true}))
+check(!$('.contextList'),'Escape')
+click('.layer .more');click('.contextList button:nth-child(3)')
+check(all('.layer').length===4,'duplicate')
+click('#undo')
+check(names()===original,'undo duplicate')
+let select=$('.layer select'),old=select.value
+select.value='screen';select.dispatchEvent(new w.Event('change',{bubbles:true}))
+check($('.layer select').value==='screen','row blend')
+click('#undo');check($('.layer select').value===old,'undo blend')
+function drag(q,from,to,above){
+ let rows=all(q),src=rows[from],target=rows[to],dt=new w.DataTransfer(),r=target.getBoundingClientRect()
+ const send=(n,t)=>n.dispatchEvent(new w.DragEvent(t,{bubbles:true,cancelable:true,dataTransfer:dt,clientY:r.top+r.height*(above?.2:.8)}))
+ send(src,'dragstart');send(target,'dragover')
+ check(target.classList.contains(above?'insertAbove':'insertBelow'),'insertion line '+q)
+ send(target,'drop');send(src,'dragend')
+ check(!$('.insertAbove,.insertBelow'),'line cleared')
+}
+drag('.layer',2,0,true)
+let a=original.split('/');a.unshift(a.pop());check(names()===a.join('/'),'bottom to top')
+drag('.layer',0,2,false);check(names()===original,'top to bottom')
+click('.layer .more');click('.contextList .danger');check(all('.layer').length===2,'delete')
+click('#new');check($('dialog.decision[open] .danger')&&$('.secondary'),'safe confirmation')
+click('.secondary');check(all('.layer').length===2,'cancel keeps project')
+click('#new');click('dialog .danger');check(!$('#modal').open,'discard')
+click('#gallery button:nth-child(2)');click('.tabs button:nth-child(2)')
+check(all('.effect .top').length>=2,'effects available')
+let m=$('.effect .top .truncate').textContent.slice(2)
+drag('.effect .top',0,1,false);check(all('.effect .top .truncate')[1].textContent.slice(2)===m,'effect reordered')
+click('#undo')
+await pause(1600);check(!$('#test').disabled,'worker preview')
+click('#test');check(!!$('dialog.stroke canvas'),'stroke pad')
+click('dialog .primary');await pause(1500)
+check(!!$('dialog .proof')&&!$('dialog .primary').disabled,'export ready')
+click('.closeDialog');click('#settings')
+let lang=$('dialog select');lang.value='Français';lang.dispatchEvent(new w.Event('change'))
+check($('#test').textContent==='Tester le trait','French')
+click('#settings');lang=$('dialog select');lang.value='English';lang.dispatchEvent(new w.Event('change'))
+check($('#test').textContent==='Test stroke','English')
+log('DONE')
+}catch(e){log('FAIL '+e.message+' '+e.stack)}
+}
+</script>

@@ -1,0 +1,84 @@
+{
+  "name": "Mechanical Dial",
+  "layers": [
+    {
+      "id": "l109",
+      "source": {
+        "type": "ring",
+        "params": {
+          "radius": 0.55,
+          "width": 0.05
+        },
+        "enabled": true,
+        "id": "m108"
+      },
+      "modifiers": [],
+      "name": "Anneau",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l112",
+      "source": {
+        "type": "capsule",
+        "params": {
+          "length": 0.18,
+          "radius": 0.02,
+          "angle": 0
+        },
+        "enabled": true,
+        "id": "m110"
+      },
+      "modifiers": [
+        {
+          "type": "radialArray",
+          "params": {
+            "count": 16,
+            "radius": 0.64,
+            "phase": 0,
+            "arc": 360,
+            "orient": "radial"
+          },
+          "enabled": true,
+          "id": "m111"
+        }
+      ],
+      "name": "Capsule",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    },
+    {
+      "id": "l114",
+      "source": {
+        "type": "circle",
+        "params": {
+          "radius": 0.11
+        },
+        "enabled": true,
+        "id": "m113"
+      },
+      "modifiers": [],
+      "name": "Disque",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Mécanique"
+}

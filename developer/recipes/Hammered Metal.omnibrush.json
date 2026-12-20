@@ -1,0 +1,66 @@
+{
+  "name": "Hammered Metal",
+  "layers": [
+    {
+      "id": "l301",
+      "source": {
+        "type": "voronoi",
+        "params": {
+          "pattern": "distance",
+          "frequency": 21,
+          "jitter": 0.95,
+          "seam": 0.11,
+          "seed": 0
+        },
+        "enabled": true,
+        "id": "m298"
+      },
+      "modifiers": [
+        {
+          "type": "levels",
+          "params": {
+            "inBlack": 0.23,
+            "inWhite": 0.94,
+            "gamma": 1,
+            "outBlack": 0,
+            "outWhite": 1
+          },
+          "enabled": true,
+          "id": "m299"
+        },
+        {
+          "type": "falloff",
+          "params": {
+            "shape": "circle",
+            "inner": 0.63,
+            "outer": 0.91,
+            "x": 0,
+            "y": 0,
+            "aspect": 1
+          },
+          "enabled": true,
+          "id": "m300"
+        }
+      ],
+      "name": "Voronoï",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Texture"
+}

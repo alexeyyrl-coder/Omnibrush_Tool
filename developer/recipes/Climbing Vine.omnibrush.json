@@ -1,0 +1,64 @@
+{
+  "name": "Climbing Vine",
+  "layers": [
+    {
+      "id": "l204",
+      "source": {
+        "type": "spline",
+        "params": {
+          "thickness": 0.018,
+          "taper": 0.96,
+          "x0": -0.47,
+          "y0": -0.67,
+          "x1": 0.88,
+          "y1": -0.32,
+          "x2": -0.86,
+          "y2": 0.36,
+          "x3": 0.37,
+          "y3": 0.72
+        },
+        "enabled": true,
+        "id": "m202"
+      },
+      "modifiers": [
+        {
+          "type": "foliage",
+          "params": {
+            "density": 23,
+            "start": 0.04,
+            "end": 0.98,
+            "leafSize": 0.25,
+            "breadth": 0.71,
+            "angle": 72,
+            "profile": "oval",
+            "variation": 0.39,
+            "shade": 0.38,
+            "paired": false,
+            "seed": 0
+          },
+          "enabled": true,
+          "id": "m203"
+        }
+      ],
+      "name": "Tige Bézier",
+      "visible": true,
+      "opacity": 1,
+      "blend": "max"
+    }
+  ],
+  "seed": 2026,
+  "schemaVersion": 1,
+  "algorithmVersion": 2,
+  "canvas": {
+    "previewSize": 512,
+    "exportSize": 2048
+  },
+  "globalModifiers": [],
+  "exportProfile": {
+    "target": "painter",
+    "format": "png",
+    "bitDepth": 16,
+    "invert": false
+  },
+  "group": "Splines"
+}
